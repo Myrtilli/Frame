@@ -29,17 +29,17 @@ Commit messages follow [Conventional Commits](https://www.conventionalcommits.or
 
 The scope is optional. Main types:
 
-| Type       | When to use                                     |
-| ---------- | ----------------------------------------------- |
-| `feat`     | new functionality                               |
-| `fix`      | bug fix                                         |
-| `docs`     | documentation only                              |
-| `style`    | formatting, no logic changes                    |
-| `refactor` | restructuring code without changing behavior   |
-| `test`     | tests                                           |
-| `build`    | build setup, dependencies                       |
-| `ci`       | GitHub Actions                                  |
-| `chore`    | other repository maintenance                    |
+| Type       | When to use                                  |
+| ---------- | -------------------------------------------- |
+| `feat`     | new functionality                            |
+| `fix`      | bug fix                                      |
+| `docs`     | documentation only                           |
+| `style`    | formatting, no logic changes                 |
+| `refactor` | restructuring code without changing behavior |
+| `test`     | tests                                        |
+| `build`    | build setup, dependencies                    |
+| `ci`       | GitHub Actions                               |
+| `chore`    | other repository maintenance                 |
 
 Examples:
 

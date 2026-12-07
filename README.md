@@ -4,11 +4,11 @@ A Letterboxd-style film diary with recommendations. Team study project.
 
 ## Team
 
-| Role      | Name        | GitHub     |
-| --------- | ----------- | ---------- |
-| Team Lead | [Full name] | [@handle]  |
-| Developer | [Full name] | [@handle]  |
-| Developer | [Full name] | [@handle]  |
+| Role      | Name        | GitHub    |
+| --------- | ----------- | --------- |
+| Team Lead | [Full name] | [@handle] |
+| Developer | [Full name] | [@handle] |
+| Developer | [Full name] | [@handle] |
 
 Task board: [GitHub Projects](<!-- TODO: board link -->)
 
