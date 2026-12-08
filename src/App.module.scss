@@ -3,6 +3,7 @@
 
 .app {
   @include mixins.page-shell;
+
   background-color: variables.$color-background;
   color: variables.$color-text;
   font-family: variables.$font-base;
