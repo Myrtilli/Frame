@@ -47,30 +47,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/d/df/Forrest_Gump.jpg"
   },
   {
-    "id": "Q47703",
-    "title": {
-      "uk": "Хрещений батько",
-      "en": "The Godfather"
-    },
-    "year": 1972,
-    "genres": [
-      "drama",
-      "thriller",
-      "crime",
-      "history"
-    ],
-    "director": {
-      "uk": "Френсіс Форд Коппола",
-      "en": "Francis Ford Coppola"
-    },
-    "runtime": 175,
-    "overview": {
-      "uk": "«Хрещений батько» (The Godfather) — культова гангстерська драма 1972 року режисера Френсіса Форда Копполи. Екранізація однойменного роману Маріо П'юзо, виданого в 1969 році. Слоган: «Пропозиція, від якої неможливо відмовитися».",
-      "en": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/1/15/The-godfather-p1-ukr.jpg"
-  },
-  {
     "id": "Q36479",
     "title": {
       "uk": "Король Лев",
@@ -93,6 +69,30 @@
       "en": "The Lion King is a 1994 American animated musical drama film directed by Roger Allers and Rob Minkoff and written by Irene Mecchi, Jonathan Roberts, and Linda Woolverton. Produced by Walt Disney Feature Animation, it features an ensemble voice cast consisting of Matthew Broderick, James Earl Jones, Jeremy Irons, Jonathan Taylor Thomas, Moira Kelly, Niketa Calame, Madge Sinclair, Nathan Lane, Ernie…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/9/9c/Korol_Lev_3D_%28UKR_Poster%2C_2011%29.jpg"
+  },
+  {
+    "id": "Q47703",
+    "title": {
+      "uk": "Хрещений батько",
+      "en": "The Godfather"
+    },
+    "year": 1972,
+    "genres": [
+      "drama",
+      "thriller",
+      "crime",
+      "history"
+    ],
+    "director": {
+      "uk": "Френсіс Форд Коппола",
+      "en": "Francis Ford Coppola"
+    },
+    "runtime": 175,
+    "overview": {
+      "uk": "«Хрещений батько» (The Godfather) — культова гангстерська драма 1972 року режисера Френсіса Форда Копполи. Екранізація однойменного роману Маріо П'юзо, виданого в 1969 році. Слоган: «Пропозиція, від якої неможливо відмовитися».",
+      "en": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel. The film features an ensemble cast that includes Marlon Brando, Al Pacino, James Caan, Richard Castellano, Robert Duvall, Sterling Hayden, John Marley, Richard Conte and Diane Keaton. It is the first installment in The Godfather…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/1/15/The-godfather-p1-ukr.jpg"
   },
   {
     "id": "Q24871",
@@ -212,6 +212,31 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/f/fe/Gladiatorteaser.jpg"
   },
   {
+    "id": "Q104123",
+    "title": {
+      "uk": "Кримінальне чтиво",
+      "en": "Pulp Fiction"
+    },
+    "year": 1994,
+    "genres": [
+      "drama",
+      "comedy",
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": {
+      "uk": "Квентін Тарантіно",
+      "en": "Quentin Tarantino"
+    },
+    "runtime": 154,
+    "overview": {
+      "uk": "«Кримінальне чтиво» (англ. Pulp Fiction) — культовий художній фільм 1994 року виробництва США, одна з найвідоміших робіт режисера Квентіна Тарантіно. Картина вважається важливою віхою в історії кінематографу, що дала відчутний імпульс розвитку незалежного американського кіно.",
+      "en": "Pulp Fiction is a 1994 American crime film written and directed by Quentin Tarantino from a story he conceived with Roger Avary. It tells four intertwining tales of crime and violence in Los Angeles. The film stars John Travolta, Samuel L. Jackson, Bruce Willis, Tim Roth, Ving Rhames, and Uma Thurman."
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/8/82/Pulp_Fiction_cover.jpg"
+  },
+  {
     "id": "Q132689",
     "title": {
       "uk": "Касабланка",
@@ -257,31 +282,6 @@
       "en": "The Dark Knight is a 2008 superhero film directed by Christopher Nolan, who co-wrote the screenplay with his brother Jonathan. Based on the DC Comics superhero Batman, it is the sequel to Batman Begins (2005), and the second installment in The Dark Knight trilogy. The plot follows the vigilante Batman, police lieutenant Jim Gordon, and district attorney Harvey Dent, who form an alliance to…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/8/8a/Dark_Knight.jpg"
-  },
-  {
-    "id": "Q104123",
-    "title": {
-      "uk": "Кримінальне чтиво",
-      "en": "Pulp Fiction"
-    },
-    "year": 1994,
-    "genres": [
-      "drama",
-      "comedy",
-      "action",
-      "thriller",
-      "crime"
-    ],
-    "director": {
-      "uk": "Квентін Тарантіно",
-      "en": "Quentin Tarantino"
-    },
-    "runtime": 154,
-    "overview": {
-      "uk": "«Кримінальне чтиво» (англ. Pulp Fiction) — культовий художній фільм 1994 року виробництва США, одна з найвідоміших робіт режисера Квентіна Тарантіно. Картина вважається важливою віхою в історії кінематографу, що дала відчутний імпульс розвитку незалежного американського кіно.",
-      "en": "Pulp Fiction is a 1994 American crime film written and directed by Quentin Tarantino from a story he conceived with Roger Avary. It tells four intertwining tales of crime and violence in Los Angeles. The film stars John Travolta, Samuel L. Jackson, Bruce Willis, Tim Roth, Ving Rhames, and Uma Thurman."
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/8/82/Pulp_Fiction_cover.jpg"
   },
   {
     "id": "Q172241",
@@ -353,6 +353,28 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/%D0%9D%D0%B0%D0%B7%D0%B0%D0%B4_%D1%83_%D0%BC%D0%B0%D0%B9%D0%B1%D1%83%D1%82%D0%BD%D1%94.jpg"
   },
   {
+    "id": "Q190050",
+    "title": {
+      "uk": "Бійцівський клуб",
+      "en": "Fight Club"
+    },
+    "year": 1999,
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "director": {
+      "uk": "Девід Фінчер",
+      "en": "David Fincher"
+    },
+    "runtime": 139,
+    "overview": {
+      "uk": "«Бійцівський клуб» (англ. Fight Club) — культовий американський художній фільм 1999 року. Це адаптація однойменного роману Чака Поланіка, опублікованого в 1996 році.",
+      "en": "Fight Club is a 1999 American film directed by David Fincher starring Brad Pitt, Edward Norton, and Helena Bonham Carter. It is based on the 1996 novel Fight Club by Chuck Palahniuk. Norton plays the unnamed narrator, who is discontented with his white-collar job."
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/6d/Fight_Club_%D0%BF%D0%BB%D0%B0%D0%BA%D0%B0%D1%82.jpg"
+  },
+  {
     "id": "Q483941",
     "title": {
       "uk": "Список Шиндлера",
@@ -375,28 +397,6 @@
       "en": "Schindler's List is a 1993 American historical drama film directed and co-produced by Steven Spielberg and written by Steven Zaillian. It is based on the historical novel Schindler's Ark (1982) by Thomas Keneally. The film follows Oskar Schindler, a German industrialist who saved more than a thousand mostly Polish–Jewish refugees from the Holocaust by employing them in his factories during World…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/1/17/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%A8%D0%B8%D0%BD%D0%B4%D0%BB%D0%B5%D1%80%D0%B0_%281993%29_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg"
-  },
-  {
-    "id": "Q190050",
-    "title": {
-      "uk": "Бійцівський клуб",
-      "en": "Fight Club"
-    },
-    "year": 1999,
-    "genres": [
-      "drama",
-      "thriller"
-    ],
-    "director": {
-      "uk": "Девід Фінчер",
-      "en": "David Fincher"
-    },
-    "runtime": 139,
-    "overview": {
-      "uk": "«Бійцівський клуб» (англ. Fight Club) — культовий американський художній фільм 1999 року. Це адаптація однойменного роману Чака Поланіка, опублікованого в 1996 році.",
-      "en": "Fight Club is a 1999 American film directed by David Fincher starring Brad Pitt, Edward Norton, and Helena Bonham Carter. It is based on the 1996 novel Fight Club by Chuck Palahniuk. Norton plays the unnamed narrator, who is discontented with his white-collar job."
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/6d/Fight_Club_%D0%BF%D0%BB%D0%B0%D0%BA%D0%B0%D1%82.jpg"
   },
   {
     "id": "Q162255",
@@ -472,30 +472,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/8/80/Park_Yurskoho_Periody_3D_%28UKR_Poster%2C_2013%29.jpg"
   },
   {
-    "id": "Q5890",
-    "title": {
-      "uk": "V означає Вендетта",
-      "en": "V for Vendetta"
-    },
-    "year": 2005,
-    "genres": [
-      "drama",
-      "action",
-      "thriller",
-      "sci-fi"
-    ],
-    "director": {
-      "uk": "Джеймс Мактіг",
-      "en": "James McTeigue"
-    },
-    "runtime": 132,
-    "overview": {
-      "uk": "«V означає Вендетта» (англ. V for Vendetta) — британсько-американсько-німецький антиутопічний політичний трилер 2006 року режисера Джеймса Мактіга, екранізація однойменного коміксу Алана Мура. На 1 березня 2024 року фільм займав 165-ту позицію у списку 250 кращих фільмів за версією IMDb.",
-      "en": "V for Vendetta is a 2005 dystopian film directed by James McTeigue from a screenplay by the Wachowskis. Serving as McTeigue's directorial debut, it is based on the 1988–89 graphic novel V for Vendetta created by Alan Moore and David Lloyd. The cast includes Natalie Portman, Hugo Weaving, Stephen Rea and John Hurt."
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/64/V_for_vendetta_1.jpg"
-  },
-  {
     "id": "Q13417189",
     "title": {
       "uk": "Інтерстеллар",
@@ -518,6 +494,30 @@
       "en": "Interstellar is a 2014 science fiction drama film directed by Christopher Nolan, who co-wrote the screenplay with his brother, Jonathan Nolan. It features an ensemble cast led by Matthew McConaughey, Anne Hathaway, Jessica Chastain, Bill Irwin, Ellen Burstyn, and Michael Caine. Set in a dystopian future where Earth is suffering from catastrophic blight and famine, the epic film follows a group of…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/2/29/Interstellar_film_poster2.jpg"
+  },
+  {
+    "id": "Q5890",
+    "title": {
+      "uk": "V означає Вендетта",
+      "en": "V for Vendetta"
+    },
+    "year": 2005,
+    "genres": [
+      "drama",
+      "action",
+      "thriller",
+      "sci-fi"
+    ],
+    "director": {
+      "uk": "Джеймс Мактіг",
+      "en": "James McTeigue"
+    },
+    "runtime": 132,
+    "overview": {
+      "uk": "«V означає Вендетта» (англ. V for Vendetta) — британсько-американсько-німецький антиутопічний політичний трилер 2006 року режисера Джеймса Мактіга, екранізація однойменного коміксу Алана Мура. На 1 березня 2024 року фільм займав 165-ту позицію у списку 250 кращих фільмів за версією IMDb.",
+      "en": "V for Vendetta is a 2005 dystopian film directed by James McTeigue from a screenplay by the Wachowskis. Serving as McTeigue's directorial debut, it is based on the 1988–89 graphic novel V for Vendetta created by Alan Moore and David Lloyd. The cast includes Natalie Portman, Hugo Weaving, Stephen Rea and John Hurt."
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/64/V_for_vendetta_1.jpg"
   },
   {
     "id": "Q104905",
@@ -568,28 +568,27 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/0/0c/The_Fellowship_Of_The_Ring.jpg"
   },
   {
-    "id": "Q2875",
+    "id": "Q17738",
     "title": {
-      "uk": "Віднесені вітром",
-      "en": "Gone with the Wind"
+      "uk": "Зоряні війни: Нова надія",
+      "en": "Star Wars"
     },
-    "year": 1939,
+    "year": 1977,
     "genres": [
-      "drama",
-      "romance",
-      "war",
-      "history"
+      "action",
+      "sci-fi",
+      "adventure"
     ],
     "director": {
-      "uk": "Сем Вуд",
-      "en": "Sam Wood"
+      "uk": "Джордж Лукас",
+      "en": "George Lucas"
     },
-    "runtime": 238,
+    "runtime": 121,
     "overview": {
-      "uk": "«Віднесені вітром» або «Звіяні вітром» (англ. Gone with the Wind) — американська епічна мелодрама 1939 року.\nЕкранізація однойменного роману американської письменниці Марґарет Мітчелл.",
-      "en": "Gone with the Wind is a 1939 American epic historical romance film adapted from the 1936 novel by Margaret Mitchell. It was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South during the Civil War and Reconstruction, the film tells the story of Scarlett O'Hara (Vivien Leigh), the strong-willed daughter of a Georgia plantation…"
+      "uk": "«Зоряні війни» (англ. Star Wars; перейменований у 1981 році на «Зоряні війни. Епізод IV. Нова надія» — англ.",
+      "en": "Star Wars (later retitled Star Wars: Episode IV – A New Hope) is a 1977 American epic space opera film written and directed by George Lucas. Produced by Lucasfilm Ltd. and distributed by Twentieth Century-Fox, it is the first film in the Star Wars franchise and the fourth chronological chapter of the \"Skywalker Saga\"."
     },
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/500px-Poster_-_Gone_With_the_Wind_01.jpg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/3/3f/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D1%96_%D0%B2%D1%96%D0%B9%D0%BD%D0%B8_-_%D0%9D%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0%D0%B4%D1%96%D1%8F.png"
   },
   {
     "id": "Q25188",
@@ -619,27 +618,28 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/%D0%9F%D0%BE%D1%87%D0%B0%D1%82%D0%BE%D0%BA_%D1%84%D1%96%D0%BB%D1%8C%D0%BC%2C_2010.jpg"
   },
   {
-    "id": "Q17738",
+    "id": "Q2875",
     "title": {
-      "uk": "Зоряні війни: Нова надія",
-      "en": "Star Wars"
+      "uk": "Віднесені вітром",
+      "en": "Gone with the Wind"
     },
-    "year": 1977,
+    "year": 1939,
     "genres": [
-      "action",
-      "sci-fi",
-      "adventure"
+      "drama",
+      "romance",
+      "war",
+      "history"
     ],
     "director": {
-      "uk": "Джордж Лукас",
-      "en": "George Lucas"
+      "uk": "Сем Вуд",
+      "en": "Sam Wood"
     },
-    "runtime": 121,
+    "runtime": 238,
     "overview": {
-      "uk": "«Зоряні війни» (англ. Star Wars; перейменований у 1981 році на «Зоряні війни. Епізод IV. Нова надія» — англ.",
-      "en": "Star Wars (later retitled Star Wars: Episode IV – A New Hope) is a 1977 American epic space opera film written and directed by George Lucas. Produced by Lucasfilm Ltd. and distributed by Twentieth Century-Fox, it is the first film in the Star Wars franchise and the fourth chronological chapter of the \"Skywalker Saga\"."
+      "uk": "«Віднесені вітром» або «Звіяні вітром» (англ. Gone with the Wind) — американська епічна мелодрама 1939 року.\nЕкранізація однойменного роману американської письменниці Марґарет Мітчелл.",
+      "en": "Gone with the Wind is a 1939 American epic historical romance film adapted from the 1936 novel by Margaret Mitchell. It was produced by David O. Selznick of Selznick International Pictures and directed by Victor Fleming. Set in the American South during the Civil War and Reconstruction, the film tells the story of Scarlett O'Hara (Vivien Leigh), the strong-willed daughter of a Georgia plantation…"
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/3/3f/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D1%96_%D0%B2%D1%96%D0%B9%D0%BD%D0%B8_-_%D0%9D%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0%D0%B4%D1%96%D1%8F.png"
+    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/500px-Poster_-_Gone_With_the_Wind_01.jpg"
   },
   {
     "id": "Q182218",
@@ -711,6 +711,29 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/a/a3/The_Return_of_the_King.jpg"
   },
   {
+    "id": "Q132863",
+    "title": {
+      "uk": "У пошуках Немо",
+      "en": "Finding Nemo"
+    },
+    "year": 2003,
+    "genres": [
+      "comedy",
+      "animation",
+      "adventure"
+    ],
+    "director": {
+      "uk": "Лі Анкрич",
+      "en": "Lee Unkrich"
+    },
+    "runtime": 100,
+    "overview": {
+      "uk": "«У пошуках Немо» (англ. Finding Nemo) — американський анімаційний пригодницько-комедійний фільм, знятий Ендрю Стентоном. Фільм розповідає про рибу-клоуна Марлін, який шукає свого єдиного сина Немо.",
+      "en": "Finding Nemo is a 2003 American animated comedy-drama film directed by Andrew Stanton, who co-wrote it with Bob Peterson and David Reynolds. Produced by Pixar Animation Studios for Walt Disney Pictures, the film stars the voices of Albert Brooks, Ellen DeGeneres, Alexander Gould, Willem Dafoe, and Geoffrey Rush. It tells the story of an overprotective clownfish named Marlin (Brooks) who, along…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/67/U_Poshykah_Nemo_%28UKR_poster%2C_2012%29.jpg"
+  },
+  {
     "id": "Q162729",
     "title": {
       "uk": "Хоробре серце",
@@ -759,29 +782,6 @@
       "en": "Terminator 2: Judgment Day is a 1991 American science fiction action film directed by James Cameron, who co-wrote the script with William Wisher. Starring Arnold Schwarzenegger, Linda Hamilton, and Robert Patrick, it is the sequel to The Terminator (1984) and is the second installment in the Terminator franchise. In the film, the malevolent artificial intelligence Skynet sends a Terminator—a…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/2/2f/%D0%A2%D0%B5%D1%80%D0%BC%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80_2.jpg"
-  },
-  {
-    "id": "Q132863",
-    "title": {
-      "uk": "У пошуках Немо",
-      "en": "Finding Nemo"
-    },
-    "year": 2003,
-    "genres": [
-      "comedy",
-      "animation",
-      "adventure"
-    ],
-    "director": {
-      "uk": "Лі Анкрич",
-      "en": "Lee Unkrich"
-    },
-    "runtime": 100,
-    "overview": {
-      "uk": "«У пошуках Немо» (англ. Finding Nemo) — американський анімаційний пригодницько-комедійний фільм, знятий Ендрю Стентоном. Фільм розповідає про рибу-клоуна Марлін, який шукає свого єдиного сина Немо.",
-      "en": "Finding Nemo is a 2003 American animated comedy-drama film directed by Andrew Stanton, who co-wrote it with Bob Peterson and David Reynolds. Produced by Pixar Animation Studios for Walt Disney Pictures, the film stars the voices of Albert Brooks, Ellen DeGeneres, Alexander Gould, Willem Dafoe, and Geoffrey Rush. It tells the story of an overprotective clownfish named Marlin (Brooks) who, along…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/6/67/U_Poshykah_Nemo_%28UKR_poster%2C_2012%29.jpg"
   },
   {
     "id": "Q46717",
@@ -922,29 +922,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/a/ac/Saving_Private_Ryan_poster.jpg"
   },
   {
-    "id": "Q23780914",
-    "title": {
-      "uk": "Месники: Війна нескінченності",
-      "en": "Avengers: Infinity War"
-    },
-    "year": 2018,
-    "genres": [
-      "action",
-      "sci-fi",
-      "adventure"
-    ],
-    "director": {
-      "uk": "Джо Руссо",
-      "en": "Joe Russo"
-    },
-    "runtime": 149,
-    "overview": {
-      "uk": "«Месники: Війна Нескінченності» (англ. «Avengers: Infinity War») — американський супергеройський фільм, знятий братами Руссо за мотивами коміксів про однойменну команду видавництва Marvel. Він є продовженням фільмів кінематографічного всесвіту Marvel.",
-      "en": "Avengers: Infinity War is a 2018 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to The Avengers (2012) and Avengers: Age of Ultron (2015), and the 19th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo and written by Christopher Markus…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e3/Infinity_War_Poster.jpg"
-  },
-  {
     "id": "Q184768",
     "title": {
       "uk": "Хрещений батько 2",
@@ -992,6 +969,29 @@
       "en": "Toy Story 3 is a 2010 American animated comedy-drama film directed by Lee Unkrich and written by Michael Arndt. Produced by Pixar Animation Studios for Walt Disney Pictures, it is the third installment in the Toy Story film series and the sequel to Toy Story 2 (1999). The film features the voices of Tom Hanks, Tim Allen, Joan Cusack, Don Rickles, Wallace Shawn, John Ratzenberger, Estelle Harris,…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/8/8f/Toy_story_3_2010_cinema_poster_ukr.jpg"
+  },
+  {
+    "id": "Q23780914",
+    "title": {
+      "uk": "Месники: Війна нескінченності",
+      "en": "Avengers: Infinity War"
+    },
+    "year": 2018,
+    "genres": [
+      "action",
+      "sci-fi",
+      "adventure"
+    ],
+    "director": {
+      "uk": "Джо Руссо",
+      "en": "Joe Russo"
+    },
+    "runtime": 149,
+    "overview": {
+      "uk": "«Месники: Війна Нескінченності» (англ. «Avengers: Infinity War») — американський супергеройський фільм, знятий братами Руссо за мотивами коміксів про однойменну команду видавництва Marvel. Він є продовженням фільмів кінематографічного всесвіту Marvel.",
+      "en": "Avengers: Infinity War is a 2018 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to The Avengers (2012) and Avengers: Age of Ultron (2015), and the 19th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo and written by Christopher Markus…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e3/Infinity_War_Poster.jpg"
   },
   {
     "id": "Q166262",
@@ -1097,6 +1097,30 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/c/c3/Alien_movie_poster.jpg"
   },
   {
+    "id": "Q181795",
+    "title": {
+      "uk": "Зоряні війни: Імперія завдає удару у відповідь",
+      "en": "The Empire Strikes Back"
+    },
+    "year": 1980,
+    "genres": [
+      "action",
+      "sci-fi",
+      "fantasy",
+      "adventure"
+    ],
+    "director": {
+      "uk": "Ірвін Кершнер",
+      "en": "Irvin Kershner"
+    },
+    "runtime": 122,
+    "overview": {
+      "uk": "«Зоряні війни. Епізод V. Імперія завдає удару у відповідь» (англ. Star Wars Episode V: The Empire Strikes Back) — науково-фантастичний фільм, знятий Ірвіном Кершнером, другий за порядком випуску, але хронологічно п'ятий фільм кіносаги «Зоряні війни».",
+      "en": "The Empire Strikes Back (also known as Star Wars: Episode V – The Empire Strikes Back) is a 1980 American epic space opera film directed by Irvin Kershner from a screenplay by Leigh Brackett and Lawrence Kasdan, based on a story by George Lucas. The sequel to Star Wars (1977), it is the second film in the Star Wars film series and the fifth chronological chapter of the \"Skywalker Saga\". Set three…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/3/3c/SW_-_Empire_Strikes_Back.jpg"
+  },
+  {
     "id": "Q24815",
     "title": {
       "uk": "Громадянин Кейн",
@@ -1120,28 +1144,24 @@
     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/500px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg"
   },
   {
-    "id": "Q181795",
+    "id": "Q181803",
     "title": {
-      "uk": "Зоряні війни: Імперія завдає удару у відповідь",
-      "en": "The Empire Strikes Back"
+      "uk": "Зоряні війни: Повернення джедая",
+      "en": "Return of the Jedi"
     },
-    "year": 1980,
+    "year": 1983,
     "genres": [
       "action",
       "sci-fi",
       "fantasy",
       "adventure"
     ],
-    "director": {
-      "uk": "Ірвін Кершнер",
-      "en": "Irvin Kershner"
-    },
-    "runtime": 122,
+    "runtime": 130,
     "overview": {
-      "uk": "«Зоряні війни. Епізод V. Імперія завдає удару у відповідь» (англ. Star Wars Episode V: The Empire Strikes Back) — науково-фантастичний фільм, знятий Ірвіном Кершнером, другий за порядком випуску, але хронологічно п'ятий фільм кіносаги «Зоряні війни».",
-      "en": "The Empire Strikes Back (also known as Star Wars: Episode V – The Empire Strikes Back) is a 1980 American epic space opera film directed by Irvin Kershner from a screenplay by Leigh Brackett and Lawrence Kasdan, based on a story by George Lucas. The sequel to Star Wars (1977), it is the second film in the Star Wars film series and the fifth chronological chapter of the \"Skywalker Saga\". Set three…"
+      "uk": "«Зоряні війни. Епізод VI. Повернення джедая» (англ. Star Wars Episode VI: Return of the Jedi) — науково-фантастичний фільм, знятий Річардом Марквендом, третій за порядком випуску, але хронологічно шостий фільм кіносаги «Зоряні війни».",
+      "en": "Return of the Jedi (also known as Star Wars: Episode VI – Return of the Jedi)  is a 1983 American epic space opera film directed by Richard Marquand from a screenplay by Lawrence Kasdan and George Lucas. The sequel to The Empire Strikes Back (1980), it is the third installment in the original Star Wars trilogy and the sixth chronological film in the \"Skywalker Saga\". The film follows the ongoing…"
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/3/3c/SW_-_Empire_Strikes_Back.jpg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/b/b2/ReturnOfTheJediPoster1983.jpg"
   },
   {
     "id": "Q61448040",
@@ -1167,24 +1187,28 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/8/84/Parasite_2019_poster.jpg"
   },
   {
-    "id": "Q181803",
+    "id": "Q108839994",
     "title": {
-      "uk": "Зоряні війни: Повернення джедая",
-      "en": "Return of the Jedi"
+      "uk": "Оппенгеймер",
+      "en": "Oppenheimer"
     },
-    "year": 1983,
+    "year": 2023,
     "genres": [
-      "action",
-      "sci-fi",
-      "fantasy",
-      "adventure"
+      "drama",
+      "thriller",
+      "biography",
+      "history"
     ],
-    "runtime": 130,
-    "overview": {
-      "uk": "«Зоряні війни. Епізод VI. Повернення джедая» (англ. Star Wars Episode VI: Return of the Jedi) — науково-фантастичний фільм, знятий Річардом Марквендом, третій за порядком випуску, але хронологічно шостий фільм кіносаги «Зоряні війни».",
-      "en": "Return of the Jedi (also known as Star Wars: Episode VI – Return of the Jedi)  is a 1983 American epic space opera film directed by Richard Marquand from a screenplay by Lawrence Kasdan and George Lucas. The sequel to The Empire Strikes Back (1980), it is the third installment in the original Star Wars trilogy and the sixth chronological film in the \"Skywalker Saga\". The film follows the ongoing…"
+    "director": {
+      "uk": "Крістофер Нолан",
+      "en": "Christopher Nolan"
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/b/b2/ReturnOfTheJediPoster1983.jpg"
+    "runtime": 10809,
+    "overview": {
+      "uk": "«Оппенгеймер» (англ. Oppenheimer) — біографічний фільм Крістофера Нолана з Кілліаном Мерфі в головній ролі Роберта Оппенгеймера, американського фізика-теоретика, якого називають «батьком атомної бомби» за його роль у «Мангеттенському проєкті» — ініціативі часів Другої світової війни, у рамках якої було розроблено першу ядерну зброю. Фільм спільного виробництва Великої Британії та США за мотивами…",
+      "en": "Oppenheimer is a 2023 epic biographical drama film written, co-produced, and directed by Christopher Nolan. It follows the life of J. Robert Oppenheimer, the American theoretical physicist who led the development of the first nuclear weapons during World War II. Based on the 2005 biography American Prometheus by Kai Bird and Martin J. Sherwin, the film dramatizes Oppenheimer's studies, his…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/9/9f/%D0%9E%D0%BF%D0%BF%D0%B5%D0%BD%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.png"
   },
   {
     "id": "Q109116",
@@ -1208,30 +1232,6 @@
       "en": "The Great Dictator is a 1940 American political satire black comedy film written, directed, produced by, and starring Charlie Chaplin. Having been the only major Hollywood filmmaker to continue to make silent films well into the period of sound films, Chaplin made this his first true sound film.\nChaplin's film advanced a stirring condemnation of the German and Italian dictators Adolf Hitler and…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/4/4f/The_Great_Dictator_%28poster%29.jpg"
-  },
-  {
-    "id": "Q108839994",
-    "title": {
-      "uk": "Оппенгеймер",
-      "en": "Oppenheimer"
-    },
-    "year": 2023,
-    "genres": [
-      "drama",
-      "thriller",
-      "biography",
-      "history"
-    ],
-    "director": {
-      "uk": "Крістофер Нолан",
-      "en": "Christopher Nolan"
-    },
-    "runtime": 10809,
-    "overview": {
-      "uk": "«Оппенгеймер» (англ. Oppenheimer) — біографічний фільм Крістофера Нолана з Кілліаном Мерфі в головній ролі Роберта Оппенгеймера, американського фізика-теоретика, якого називають «батьком атомної бомби» за його роль у «Мангеттенському проєкті» — ініціативі часів Другої світової війни, у рамках якої було розроблено першу ядерну зброю. Фільм спільного виробництва Великої Британії та США за мотивами…",
-      "en": "Oppenheimer is a 2023 epic biographical drama film written, co-produced, and directed by Christopher Nolan. It follows the life of J. Robert Oppenheimer, the American theoretical physicist who led the development of the first nuclear weapons during World War II. Based on the 2005 biography American Prometheus by Kai Bird and Martin J. Sherwin, the film dramatizes Oppenheimer's studies, his…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/9/9f/%D0%9E%D0%BF%D0%BF%D0%B5%D0%BD%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.png"
   },
   {
     "id": "Q172975",
@@ -1307,6 +1307,27 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/e/ed/%D0%91%D0%B5%D0%B7%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D1%96_%D0%B2%D0%B8%D1%80%D0%BE%D0%B4%D0%BA%D0%B8.jpg"
   },
   {
+    "id": "Q174284",
+    "title": {
+      "uk": "Індіана Джонс: У пошуках втраченого ковчега",
+      "en": "Raiders of the Lost Ark"
+    },
+    "year": 1981,
+    "genres": [
+      "action"
+    ],
+    "director": {
+      "uk": "Стівен Спілберґ",
+      "en": "Steven Spielberg"
+    },
+    "runtime": 115,
+    "overview": {
+      "uk": "«Індіана Джонс: У пошуках втраченого ковчега» (англ. Indiana Jones and the Raiders of the Lost Ark), також відомий як «Шукачі втраченого ковчега» (англ. Raiders of the Lost Ark — Викрадачі втраченого ковчега) — пригодницький кінофільм, знятий у 1981 році режисером Стівеном Спілбергом.",
+      "en": "Raiders of the Lost Ark is a 1981 American action-adventure film directed by Steven Spielberg and written by Lawrence Kasdan, based on a story by George Lucas and Philip Kaufman. Set in 1936, the film stars Harrison Ford as Indiana Jones, a globetrotting archaeologist vying with Nazi German forces to recover the long-lost Ark of the Covenant which is said to make an army invincible. Teaming up…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/4/4b/Raiders.jpg"
+  },
+  {
     "id": "Q19355",
     "title": {
       "uk": "Життя прекрасне",
@@ -1349,51 +1370,6 @@
       "en": "American Beauty is a 1999 American black comedy and psychological drama film directed by Sam Mendes in his feature-film directorial debut, and written by Alan Ball. Kevin Spacey stars as Lester Burnham, an advertising executive who experiences a midlife crisis after becoming infatuated with his daughter’s teenage best friend, played by Mena Suvari. Annette Bening stars as Lester's materialistic…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e2/Krasa_po-amerykans%60ky.jpg"
-  },
-  {
-    "id": "Q174284",
-    "title": {
-      "uk": "Індіана Джонс: У пошуках втраченого ковчега",
-      "en": "Raiders of the Lost Ark"
-    },
-    "year": 1981,
-    "genres": [
-      "action"
-    ],
-    "director": {
-      "uk": "Стівен Спілберґ",
-      "en": "Steven Spielberg"
-    },
-    "runtime": 115,
-    "overview": {
-      "uk": "«Індіана Джонс: У пошуках втраченого ковчега» (англ. Indiana Jones and the Raiders of the Lost Ark), також відомий як «Шукачі втраченого ковчега» (англ. Raiders of the Lost Ark — Викрадачі втраченого ковчега) — пригодницький кінофільм, знятий у 1981 році режисером Стівеном Спілбергом.",
-      "en": "Raiders of the Lost Ark is a 1981 American action-adventure film directed by Steven Spielberg and written by Lawrence Kasdan, based on a story by George Lucas and Philip Kaufman. Set in 1936, the film stars Harrison Ford as Indiana Jones, a globetrotting archaeologist vying with Nazi German forces to recover the long-lost Ark of the Covenant which is said to make an army invincible. Teaming up…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/4/4b/Raiders.jpg"
-  },
-  {
-    "id": "Q47221",
-    "title": {
-      "uk": "Таксист",
-      "en": "Taxi Driver"
-    },
-    "year": 1976,
-    "genres": [
-      "drama",
-      "action",
-      "thriller",
-      "crime"
-    ],
-    "director": {
-      "uk": "Мартін Скорсезе",
-      "en": "Martin Scorsese"
-    },
-    "runtime": 114,
-    "overview": {
-      "uk": "«Таксист» (англ. Taxi Driver) — американський психологічний трилер у стилі неонуар режисера Мартіна Скорсезе за сценарієм Пола Шредера 1976 року. У головних ролях: Роберт Де Ніро, Джоді Фостер, Сібілл Шеперд, Гарві Кейтель, Пітер Бойл, Леонард Гарріс та Альберт Брукс.",
-      "en": "Taxi Driver is a 1976 American neo-noir psychological drama film directed by Martin Scorsese and written by Paul Schrader. Set in New York City in a time of urban decay following the Vietnam War, it stars Robert De Niro as taxi driver Travis Bickle, whose mental state deteriorates as he works nights in the city, eventually having a mental breakdown and becoming a vigilante. The film also features…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/0/03/%D0%A2%D0%B0%D0%BA%D1%81%D0%B8%D1%81%D1%821976.jpg"
   },
   {
     "id": "Q183081",
@@ -1443,6 +1419,53 @@
       "en": "The Green Mile is a 1999 American epic fantasy drama film written and directed by Frank Darabont and based on the 1996 novel by Stephen King. It stars Tom Hanks as a death row correctional officer during the Great Depression who witnesses supernatural events following the arrival of an enigmatic convict (Michael Clarke Duncan) at his facility.\nThe Green Mile was released by Warner Bros."
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/5/5e/Green_mile_%28%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%BC%D0%B8%D0%BB%D1%8F%29.jpg"
+  },
+  {
+    "id": "Q47221",
+    "title": {
+      "uk": "Таксист",
+      "en": "Taxi Driver"
+    },
+    "year": 1976,
+    "genres": [
+      "drama",
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": {
+      "uk": "Мартін Скорсезе",
+      "en": "Martin Scorsese"
+    },
+    "runtime": 114,
+    "overview": {
+      "uk": "«Таксист» (англ. Taxi Driver) — американський психологічний трилер у стилі неонуар режисера Мартіна Скорсезе за сценарієм Пола Шредера 1976 року. У головних ролях: Роберт Де Ніро, Джоді Фостер, Сібілл Шеперд, Гарві Кейтель, Пітер Бойл, Леонард Гарріс та Альберт Брукс.",
+      "en": "Taxi Driver is a 1976 American neo-noir psychological drama film directed by Martin Scorsese and written by Paul Schrader. Set in New York City in a time of urban decay following the Vietnam War, it stars Robert De Niro as taxi driver Travis Bickle, whose mental state deteriorates as he works nights in the city, eventually having a mental breakdown and becoming a vigilante. The film also features…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/0/03/%D0%A2%D0%B0%D0%BA%D1%81%D0%B8%D1%81%D1%821976.jpg"
+  },
+  {
+    "id": "Q105598",
+    "title": {
+      "uk": "Міцний горішок",
+      "en": "Die Hard"
+    },
+    "year": 1988,
+    "genres": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": {
+      "uk": "Джон МакТірнан",
+      "en": "John McTiernan"
+    },
+    "runtime": 131,
+    "overview": {
+      "uk": "«Міцний горішок» (англ. Die Hard) — американський бойовик 1988 року, знятий режисером Джоном МакТірнаном за романом Родеріка Торпа «Ніщо не вічне». Спочатку сценарій писався для продовження фільму «Командо».",
+      "en": "Die Hard is a 1988 American action film directed by John McTiernan and written by Jeb Stuart and Steven E. de Souza, based on the 1979 novel Nothing Lasts Forever by Roderick Thorp. It stars Bruce Willis, Alan Rickman, Alexander Godunov, and Bonnie Bedelia, with Reginald VelJohnson, William Atherton, Paul Gleason, and Hart Bochner in supporting roles. Die Hard follows a New York City police…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/9/97/%D0%9C%D1%96%D1%86%D0%BD%D0%B8%D0%B9_%D0%B3%D0%BE%D1%80%D1%96%D1%88%D0%BE%D0%BA_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.jpg"
   },
   {
     "id": "Q150804",
@@ -1495,76 +1518,6 @@
     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Psycho_%281960%29_theatrical_poster.jpg/500px-Psycho_%281960%29_theatrical_poster.jpg"
   },
   {
-    "id": "Q484048",
-    "title": {
-      "uk": "Амелі",
-      "en": "Amélie"
-    },
-    "year": 2001,
-    "genres": [
-      "drama",
-      "comedy",
-      "romance"
-    ],
-    "director": {
-      "uk": "Жан-П'єр Жене",
-      "en": "Jean-Pierre Jeunet"
-    },
-    "runtime": 122,
-    "overview": {
-      "uk": "«Амелі», в оригіналі «Казкова доля Амелі Пулен» (фр. Le Fabuleux Destin d’Amélie Poulain) — романтична кінокомедія 2001 року французького кінорежисера Жана-П'єра Жене з Одрі Тоту у головній ролі. Фільм вирізнявся новітнім для свого часу творчим використанням комп'ютерної графіки та цифрової обробки зображення і змальовував дещо ідеалізовану картину паризького життя на Монмартрі.",
-      "en": "Le Fabuleux Destin d'Amélie Poulain, often shortened to Amélie, is a 2001 French-language romantic comedy film directed by Jean-Pierre Jeunet. Written by Jeunet with Guillaume Laurant, the film is a whimsical depiction of contemporary Parisian life, set in Montmartre. It tells the story of Amélie Poulain, played by Audrey Tautou, a shy and quirky waitress who decides to change the lives of those…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/8/89/Ameli_poster_%28ukr%29.jpg"
-  },
-  {
-    "id": "Q46551",
-    "title": {
-      "uk": "Престиж",
-      "en": "The Prestige"
-    },
-    "year": 2006,
-    "genres": [
-      "drama",
-      "thriller",
-      "fantasy",
-      "mystery"
-    ],
-    "director": {
-      "uk": "Крістофер Нолан",
-      "en": "Christopher Nolan"
-    },
-    "runtime": 125,
-    "overview": {
-      "uk": "«Престиж» (англ. The Prestige, 2006) — науково-фантастичний фільм режисера Крістофера Нолана. Екранізація однойменного роману 1995 року письменника-фантаста Крістофера Пріста.",
-      "en": "The Prestige is a 2006 thriller film directed by Christopher Nolan, who co-wrote the screenplay with his brother Jonathan Nolan, based on the 1995 novel by Christopher Priest. Set in Victorian London, the film stars Hugh Jackman and Christian Bale as stage magicians who compete to create a superior teleportation illusion.\nThe supporting cast includes Michael Caine, Scarlett Johansson, Rebecca…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/ec/%D0%9F%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%B6_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.jpg"
-  },
-  {
-    "id": "Q105598",
-    "title": {
-      "uk": "Міцний горішок",
-      "en": "Die Hard"
-    },
-    "year": 1988,
-    "genres": [
-      "action",
-      "thriller",
-      "crime"
-    ],
-    "director": {
-      "uk": "Джон МакТірнан",
-      "en": "John McTiernan"
-    },
-    "runtime": 131,
-    "overview": {
-      "uk": "«Міцний горішок» (англ. Die Hard) — американський бойовик 1988 року, знятий режисером Джоном МакТірнаном за романом Родеріка Торпа «Ніщо не вічне». Спочатку сценарій писався для продовження фільму «Командо».",
-      "en": "Die Hard is a 1988 American action film directed by John McTiernan and written by Jeb Stuart and Steven E. de Souza, based on the 1979 novel Nothing Lasts Forever by Roderick Thorp. It stars Bruce Willis, Alan Rickman, Alexander Godunov, and Bonnie Bedelia, with Reginald VelJohnson, William Atherton, Paul Gleason, and Hart Bochner in supporting roles. Die Hard follows a New York City police…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/9/97/%D0%9C%D1%96%D1%86%D0%BD%D0%B8%D0%B9_%D0%B3%D0%BE%D1%80%D1%96%D1%88%D0%BE%D0%BA_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.jpg"
-  },
-  {
     "id": "Q171669",
     "title": {
       "uk": "Пролітаючи над гніздом зозулі",
@@ -1609,6 +1562,53 @@
       "en": "Lawrence of Arabia is a 1962 epic biographical war drama film directed by David Lean and produced by Sam Spiegel through the latter's British company Horizon Pictures and distributed by Columbia Pictures. It is based on the life of T. E. Lawrence and his 1926 book Seven Pillars of Wisdom (also known as Revolt in the Desert). Lawrence of Arabia introduces Peter O'Toole as Lawrence, with Alec…"
     },
     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lawrence_of_arabia_ver3_xxlg.jpg/500px-Lawrence_of_arabia_ver3_xxlg.jpg"
+  },
+  {
+    "id": "Q46551",
+    "title": {
+      "uk": "Престиж",
+      "en": "The Prestige"
+    },
+    "year": 2006,
+    "genres": [
+      "drama",
+      "thriller",
+      "fantasy",
+      "mystery"
+    ],
+    "director": {
+      "uk": "Крістофер Нолан",
+      "en": "Christopher Nolan"
+    },
+    "runtime": 125,
+    "overview": {
+      "uk": "«Престиж» (англ. The Prestige, 2006) — науково-фантастичний фільм режисера Крістофера Нолана. Екранізація однойменного роману 1995 року письменника-фантаста Крістофера Пріста.",
+      "en": "The Prestige is a 2006 thriller film directed by Christopher Nolan, who co-wrote the screenplay with his brother Jonathan Nolan, based on the 1995 novel by Christopher Priest. Set in Victorian London, the film stars Hugh Jackman and Christian Bale as stage magicians who compete to create a superior teleportation illusion.\nThe supporting cast includes Michael Caine, Scarlett Johansson, Rebecca…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/ec/%D0%9F%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%B6_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80%29.jpg"
+  },
+  {
+    "id": "Q484048",
+    "title": {
+      "uk": "Амелі",
+      "en": "Amélie"
+    },
+    "year": 2001,
+    "genres": [
+      "drama",
+      "comedy",
+      "romance"
+    ],
+    "director": {
+      "uk": "Жан-П'єр Жене",
+      "en": "Jean-Pierre Jeunet"
+    },
+    "runtime": 122,
+    "overview": {
+      "uk": "«Амелі», в оригіналі «Казкова доля Амелі Пулен» (фр. Le Fabuleux Destin d’Amélie Poulain) — романтична кінокомедія 2001 року французького кінорежисера Жана-П'єра Жене з Одрі Тоту у головній ролі. Фільм вирізнявся новітнім для свого часу творчим використанням комп'ютерної графіки та цифрової обробки зображення і змальовував дещо ідеалізовану картину паризького життя на Монмартрі.",
+      "en": "Le Fabuleux Destin d'Amélie Poulain, often shortened to Amélie, is a 2001 French-language romantic comedy film directed by Jean-Pierre Jeunet. Written by Jeunet with Guillaume Laurant, the film is a whimsical depiction of contemporary Parisian life, set in Montmartre. It tells the story of Amélie Poulain, played by Audrey Tautou, a shy and quirky waitress who decides to change the lives of those…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/8/89/Ameli_poster_%28ukr%29.jpg"
   },
   {
     "id": "Q2345",
@@ -1680,6 +1680,30 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/2/25/The_Shining_poster.jpg"
   },
   {
+    "id": "Q189540",
+    "title": {
+      "uk": "Сім самураїв",
+      "en": "Seven Samurai"
+    },
+    "year": 1954,
+    "genres": [
+      "drama",
+      "action",
+      "adventure",
+      "history"
+    ],
+    "director": {
+      "uk": "Куросава Акіра",
+      "en": "Akira Kurosawa"
+    },
+    "runtime": 207,
+    "overview": {
+      "uk": "«Сім самураїв» (яп. 七人の侍, Сітінін но самурай) — японський епічний дзідайґекі фільм 1954 року, знятий Акірою Куросавою за сценарієм, написаним разом із Сінобу Хасімото та Хідео Оґуні. У головних ролях — Тосіро Міфуне, Такасі Сімура, Кейко Цусіма та Юкіко Сімадзакі.",
+      "en": "Seven Samurai (Japanese: 七人の侍, Hepburn: Shichinin no Samurai) is a 1954 Japanese epic jidaigeki film directed by Akira Kurosawa from a screenplay co-written with Shinobu Hashimoto and Hideo Oguni. Starring Toshirō Mifune, Takashi Shimura, Keiko Tsushima and Yukiko Shimazaki, it tells the story of a village of peasants who hire seven samurai to help defend their village from bandits who will return…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/b/bf/Seven_samurai_poster.jpg"
+  },
+  {
     "id": "Q571032",
     "title": {
       "uk": "Джанґо вільний",
@@ -1732,80 +1756,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/3/33/%D0%9A%D0%BE%D0%BA%D0%BE_2017_%D1%80%D1%96%D0%BA_%28%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D0%B4%D0%BE_%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83%29.jpg"
   },
   {
-    "id": "Q189540",
-    "title": {
-      "uk": "Сім самураїв",
-      "en": "Seven Samurai"
-    },
-    "year": 1954,
-    "genres": [
-      "drama",
-      "action",
-      "adventure",
-      "history"
-    ],
-    "director": {
-      "uk": "Куросава Акіра",
-      "en": "Akira Kurosawa"
-    },
-    "runtime": 207,
-    "overview": {
-      "uk": "«Сім самураїв» (яп. 七人の侍, Сітінін но самурай) — японський епічний дзідайґекі фільм 1954 року, знятий Акірою Куросавою за сценарієм, написаним разом із Сінобу Хасімото та Хідео Оґуні. У головних ролях — Тосіро Міфуне, Такасі Сімура, Кейко Цусіма та Юкіко Сімадзакі.",
-      "en": "Seven Samurai (Japanese: 七人の侍, Hepburn: Shichinin no Samurai) is a 1954 Japanese epic jidaigeki film directed by Akira Kurosawa from a screenplay co-written with Shinobu Hashimoto and Hideo Oguni. Starring Toshirō Mifune, Takashi Shimura, Keiko Tsushima and Yukiko Shimazaki, it tells the story of a village of peasants who hire seven samurai to help defend their village from bandits who will return…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/b/bf/Seven_samurai_poster.jpg"
-  },
-  {
-    "id": "Q484675",
-    "title": {
-      "uk": "Леон",
-      "en": "Léon: The Professional"
-    },
-    "year": 1994,
-    "genres": [
-      "drama",
-      "action",
-      "thriller",
-      "crime",
-      "mystery"
-    ],
-    "director": {
-      "uk": "Люк Бессон",
-      "en": "Luc Besson"
-    },
-    "runtime": 110,
-    "overview": {
-      "uk": "«Леон» (фр. Léon), також відомий під назвами «Професіонал» (фр. Le Professionnel), «Леон: Професіонал» і «Леон-кілер» — культовий фільм 1994 року, знятий французьким режисером Люком Бессоном за його власним сценарієм.",
-      "en": "Léon (released in the United States and Australia as The Professional originally and then as Léon: The Professional) is a 1994 French English-language action-thriller film written and directed by Luc Besson. It stars Jean Reno, Gary Oldman and Natalie Portman in her feature film debut. The plot centers on Léon (Reno), an Italian-American professional hitman who reluctantly takes in twelve-year-old…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/L%C3%A9on_poster.JPG"
-  },
-  {
-    "id": "Q42047",
-    "title": {
-      "uk": "Славні хлопці",
-      "en": "Goodfellas"
-    },
-    "year": 1990,
-    "genres": [
-      "drama",
-      "thriller",
-      "crime",
-      "biography",
-      "history"
-    ],
-    "director": {
-      "uk": "Мартін Скорсезе",
-      "en": "Martin Scorsese"
-    },
-    "runtime": 145,
-    "overview": {
-      "uk": "«Славні хлопці», або «Круті хлопці» (англ. Goodfellas) — американський фільм режисера Мартіна Скорсезе 1990 року. Екранізація нон-фікшн книги Ніколаса Піледжі «Wiseguy» 1985 року.",
-      "en": "Goodfellas (stylized as GoodFellas) is a 1990 American gangster film directed by Martin Scorsese, written by Nicholas Pileggi and Scorsese, and produced by Irwin Winkler. It is a film adaptation of Pileggi's 1985 nonfiction book Wiseguy. Starring Robert De Niro, Ray Liotta, Joe Pesci, Lorraine Bracco and Paul Sorvino, the film narrates the rise and fall of Mafia associate Henry Hill and his…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/4/44/GoodfellasUK.jpg"
-  },
-  {
     "id": "Q186572",
     "title": {
       "uk": "Принцеса Мононоке",
@@ -1856,29 +1806,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/8/83/Se7en_%28poster%29.jpg"
   },
   {
-    "id": "Q214801",
-    "title": {
-      "uk": "Шоу Трумена",
-      "en": "The Truman Show"
-    },
-    "year": 1998,
-    "genres": [
-      "drama",
-      "comedy",
-      "sci-fi"
-    ],
-    "director": {
-      "uk": "Пітер Вір",
-      "en": "Peter Weir"
-    },
-    "runtime": 99,
-    "overview": {
-      "uk": "«Шоу Трумена» (англ. The Truman Show) — американський сатиричний фільм 1998 року з Джимом Керрі у головній ролі. Українською мовою фільм було перекладено й озвучено ТО «Цікава ідея» на замовлення toloka.to.",
-      "en": "The Truman Show is a 1998 American comedy-drama film directed by Peter Weir, and written and co-produced by Andrew Niccol. It stars Jim Carrey as Truman Burbank, a man who is unaware that he is living on a colossal soundstage, and that his life is the subject of a reality television show. The supporting cast includes Laura Linney, Ed Harris, Noah Emmerich, Natascha McElhone, Holland Taylor, and…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/a/aa/%D0%A8%D0%BE%D1%83_%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg"
-  },
-  {
     "id": "Q190956",
     "title": {
       "uk": "Амадей",
@@ -1902,28 +1829,77 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/2/2f/Amadeusmov.jpg"
   },
   {
-    "id": "Q47075",
+    "id": "Q214801",
     "title": {
-      "uk": "Обличчя зі шрамом",
-      "en": "Scarface"
+      "uk": "Шоу Трумена",
+      "en": "The Truman Show"
     },
-    "year": 1983,
+    "year": 1998,
+    "genres": [
+      "drama",
+      "comedy",
+      "sci-fi"
+    ],
+    "director": {
+      "uk": "Пітер Вір",
+      "en": "Peter Weir"
+    },
+    "runtime": 99,
+    "overview": {
+      "uk": "«Шоу Трумена» (англ. The Truman Show) — американський сатиричний фільм 1998 року з Джимом Керрі у головній ролі. Українською мовою фільм було перекладено й озвучено ТО «Цікава ідея» на замовлення toloka.to.",
+      "en": "The Truman Show is a 1998 American comedy-drama film directed by Peter Weir, and written and co-produced by Andrew Niccol. It stars Jim Carrey as Truman Burbank, a man who is unaware that he is living on a colossal soundstage, and that his life is the subject of a reality television show. The supporting cast includes Laura Linney, Ed Harris, Noah Emmerich, Natascha McElhone, Holland Taylor, and…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/a/aa/%D0%A8%D0%BE%D1%83_%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg"
+  },
+  {
+    "id": "Q42047",
+    "title": {
+      "uk": "Славні хлопці",
+      "en": "Goodfellas"
+    },
+    "year": 1990,
+    "genres": [
+      "drama",
+      "thriller",
+      "crime",
+      "biography",
+      "history"
+    ],
+    "director": {
+      "uk": "Мартін Скорсезе",
+      "en": "Martin Scorsese"
+    },
+    "runtime": 145,
+    "overview": {
+      "uk": "«Славні хлопці», або «Круті хлопці» (англ. Goodfellas) — американський фільм режисера Мартіна Скорсезе 1990 року. Екранізація нон-фікшн книги Ніколаса Піледжі «Wiseguy» 1985 року.",
+      "en": "Goodfellas (stylized as GoodFellas) is a 1990 American gangster film directed by Martin Scorsese, written by Nicholas Pileggi and Scorsese, and produced by Irwin Winkler. It is a film adaptation of Pileggi's 1985 nonfiction book Wiseguy. Starring Robert De Niro, Ray Liotta, Joe Pesci, Lorraine Bracco and Paul Sorvino, the film narrates the rise and fall of Mafia associate Henry Hill and his…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/4/44/GoodfellasUK.jpg"
+  },
+  {
+    "id": "Q484675",
+    "title": {
+      "uk": "Леон",
+      "en": "Léon: The Professional"
+    },
+    "year": 1994,
     "genres": [
       "drama",
       "action",
       "thriller",
-      "crime"
+      "crime",
+      "mystery"
     ],
     "director": {
-      "uk": "Браян Де Пальма",
-      "en": "Brian De Palma"
+      "uk": "Люк Бессон",
+      "en": "Luc Besson"
     },
-    "runtime": 170,
+    "runtime": 110,
     "overview": {
-      "uk": "«Обличчя зі шрамом» (англ. Scarface) — культовий фільм американського режисера Брайана Де Пальми. Римейк фільму 1932 року Говарда Гоукса з Полом Муні в головній ролі з урахуванням сучасних реалій.",
-      "en": "Scarface is a 1983 American epic crime drama film directed by Brian De Palma from a screenplay by Oliver Stone. It is loosely based on the 1930 novel by Armitage Trail and is a remake of the 1932 film of the same name directed by Howard Hawks. The film stars an ensemble cast led by Al Pacino, who stars as Cuban refugee Tony Montana."
+      "uk": "«Леон» (фр. Léon), також відомий під назвами «Професіонал» (фр. Le Professionnel), «Леон: Професіонал» і «Леон-кілер» — культовий фільм 1994 року, знятий французьким режисером Люком Бессоном за його власним сценарієм.",
+      "en": "Léon (released in the United States and Australia as The Professional originally and then as Léon: The Professional) is a 1994 French English-language action-thriller film written and directed by Luc Besson. It stars Jean Reno, Gary Oldman and Natalie Portman in her feature film debut. The plot centers on Léon (Reno), an Italian-American professional hitman who reluctantly takes in twelve-year-old…"
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/5/5c/Scarface.jpg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/L%C3%A9on_poster.JPG"
   },
   {
     "id": "Q105702",
@@ -1997,6 +1973,30 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/6/63/Rocky1.jpg"
   },
   {
+    "id": "Q189505",
+    "title": {
+      "uk": "Щелепи",
+      "en": "Jaws"
+    },
+    "year": 1975,
+    "genres": [
+      "thriller",
+      "horror",
+      "sci-fi",
+      "adventure"
+    ],
+    "director": {
+      "uk": "Стівен Спілберґ",
+      "en": "Steven Spielberg"
+    },
+    "runtime": 124,
+    "overview": {
+      "uk": "«Щелепи» (англ. Jaws; США, 1975) — класичний трилер режисера Стівена Спілберга. Екранізація однойменного твору Пітера Бенчлі.",
+      "en": "Jaws is a 1975 American  thriller film directed by Steven Spielberg, based on the 1974 novel by Peter Benchley. It stars Roy Scheider as police chief Martin Brody, who with the help of a marine biologist (Richard Dreyfuss) and a professional shark hunter (Robert Shaw) hunts a man-eating great white shark that attacks beachgoers at a New England resort town. Murray Hamilton plays the town's mayor,…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/2/20/Jaws_DVD.jpg"
+  },
+  {
     "id": "Q190525",
     "title": {
       "uk": "Пам'ятай",
@@ -2022,50 +2022,28 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/c/c7/Memento_poster.jpg"
   },
   {
-    "id": "Q189505",
+    "id": "Q47075",
     "title": {
-      "uk": "Щелепи",
-      "en": "Jaws"
+      "uk": "Обличчя зі шрамом",
+      "en": "Scarface"
     },
-    "year": 1975,
-    "genres": [
-      "thriller",
-      "horror",
-      "sci-fi",
-      "adventure"
-    ],
-    "director": {
-      "uk": "Стівен Спілберґ",
-      "en": "Steven Spielberg"
-    },
-    "runtime": 124,
-    "overview": {
-      "uk": "«Щелепи» (англ. Jaws; США, 1975) — класичний трилер режисера Стівена Спілберга. Екранізація однойменного твору Пітера Бенчлі.",
-      "en": "Jaws is a 1975 American  thriller film directed by Steven Spielberg, based on the 1974 novel by Peter Benchley. It stars Roy Scheider as police chief Martin Brody, who with the help of a marine biologist (Richard Dreyfuss) and a professional shark hunter (Robert Shaw) hunts a man-eating great white shark that attacks beachgoers at a New England resort town. Murray Hamilton plays the town's mayor,…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/2/20/Jaws_DVD.jpg"
-  },
-  {
-    "id": "Q39571",
-    "title": {
-      "uk": "Мій сусід Тоторо",
-      "en": "My Neighbor Totoro"
-    },
-    "year": 1988,
+    "year": 1983,
     "genres": [
       "drama",
-      "fantasy"
+      "action",
+      "thriller",
+      "crime"
     ],
     "director": {
-      "uk": "Хаяо Міядзакі",
-      "en": "Hayao Miyazaki"
+      "uk": "Браян Де Пальма",
+      "en": "Brian De Palma"
     },
-    "runtime": 86,
+    "runtime": 170,
     "overview": {
-      "uk": "«Мій сусід Тоторо» (яп. となりのトトロ, Tonari no Totoro, «сусід Тоторо», англ. My Neighbor Totoro) — японський анімаційний фільм студії «Ґіблі» 1988 року.",
-      "en": "My Neighbor Totoro is a 1988 Japanese animated fantasy film written and directed by Hayao Miyazaki and animated by Studio Ghibli for Tokuma Shoten. It stars the voices of Noriko Hidaka, Chika Sakamoto and Hitoshi Takagi, and focuses on two young sisters who, after moving with their father to the countryside, experience interactions with friendly wood spirits in postwar Japan.\nThe film explores…"
+      "uk": "«Обличчя зі шрамом» (англ. Scarface) — культовий фільм американського режисера Брайана Де Пальми. Римейк фільму 1932 року Говарда Гоукса з Полом Муні в головній ролі з урахуванням сучасних реалій.",
+      "en": "Scarface is a 1983 American epic crime drama film directed by Brian De Palma from a screenplay by Oliver Stone. It is loosely based on the 1930 novel by Armitage Trail and is a remake of the 1932 film of the same name directed by Howard Hawks. The film stars an ensemble cast led by Al Pacino, who stars as Cuban refugee Tony Montana."
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/d/db/My_Neighbor_Totoro.jpg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/5/5c/Scarface.jpg"
   },
   {
     "id": "Q189330",
@@ -2119,31 +2097,48 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/7/71/%D0%9E%D1%81%D1%82%D1%80%D1%96%D0%B2_%D0%BF%D1%80%D0%BE%D0%BA%D0%BB%D1%8F%D1%82%D0%B8%D1%85.jpg"
   },
   {
-    "id": "Q72962",
+    "id": "Q39571",
     "title": {
-      "uk": "Скажені пси",
-      "en": "Reservoir Dogs"
+      "uk": "Мій сусід Тоторо",
+      "en": "My Neighbor Totoro"
     },
-    "year": 1992,
+    "year": 1988,
     "genres": [
       "drama",
-      "comedy",
-      "action",
-      "thriller",
-      "crime",
-      "adventure",
-      "mystery"
+      "fantasy"
     ],
     "director": {
-      "uk": "Квентін Тарантіно",
-      "en": "Quentin Tarantino"
+      "uk": "Хаяо Міядзакі",
+      "en": "Hayao Miyazaki"
     },
-    "runtime": 99,
+    "runtime": 86,
     "overview": {
-      "uk": "«Скажені пси» (англ. Reservoir Dogs) — перший повнометражний фільм режисера Квентіна Тарантіно, психологічна драма з кримінальним сюжетом. Квентін Тарантіно цим фільмом започаткував свій фірмовий стиль: яскраві діалоги, нелінійний розвиток сюжету, спритні стрибки назад і вперед у часі, щоб виявляти нові деталі або грані героїв.",
-      "en": "Reservoir Dogs is a 1992 American heist film written and directed by Quentin Tarantino in his feature-length directorial debut. It stars Harvey Keitel, Tim Roth, Chris Penn, Steve Buscemi, Lawrence Tierney, Michael Madsen, Tarantino, and Edward Bunker as diamond thieves whose heist of a jewelry store goes terribly wrong. Kirk Baltz, Randy Brooks, and Steven Wright also play supporting roles."
+      "uk": "«Мій сусід Тоторо» (яп. となりのトトロ, Tonari no Totoro, «сусід Тоторо», англ. My Neighbor Totoro) — японський анімаційний фільм студії «Ґіблі» 1988 року.",
+      "en": "My Neighbor Totoro is a 1988 Japanese animated fantasy film written and directed by Hayao Miyazaki and animated by Studio Ghibli for Tokuma Shoten. It stars the voices of Noriko Hidaka, Chika Sakamoto and Hitoshi Takagi, and focuses on two young sisters who, after moving with their father to the countryside, experience interactions with friendly wood spirits in postwar Japan.\nThe film explores…"
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/Reservoir_Dogs.jpeg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/d/db/My_Neighbor_Totoro.jpg"
+  },
+  {
+    "id": "Q193835",
+    "title": {
+      "uk": "Розумник Вілл Гантінг",
+      "en": "Good Will Hunting"
+    },
+    "year": 1997,
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "director": {
+      "uk": "Ґас Ван Сент",
+      "en": "Gus Van Sant"
+    },
+    "runtime": 126,
+    "overview": {
+      "uk": "«Розумник Вілл Гантінг» (англ. Good Will Hunting) — американський фільм режисера Гаса Ван Сента, знятий у 1997 році. Фільм присвячений пам'яті Алена Гінсберга та Вільяма Бероуза.",
+      "en": "Good Will Hunting is a 1997 American drama film directed by Gus Van Sant and written by Ben Affleck and Matt Damon. It stars Damon, Affleck, Robin Williams, Stellan Skarsgård, and Minnie Driver, with Casey Affleck and Cole Hauser in supporting roles. Set in Boston, the film follows Will Hunting (Damon), a troubled but self-taught genius working as a janitor at MIT, whose talent is discovered by…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/2/21/%D0%A0%D0%BE%D0%B7%D1%83%D0%BC%D0%BD%D0%B8%D0%BA_%D0%92%D1%96%D0%BB%D0%BB_%D0%93%D0%B0%D0%BD%D1%82%D1%96%D0%BD%D2%91.jpg"
   },
   {
     "id": "Q204191",
@@ -2170,26 +2165,31 @@
     "poster": "https://upload.wikimedia.org/wikipedia/uk/9/95/Its_A_Wonderful_Life_Movie_Poster.jpg"
   },
   {
-    "id": "Q193835",
+    "id": "Q72962",
     "title": {
-      "uk": "Розумник Вілл Гантінг",
-      "en": "Good Will Hunting"
+      "uk": "Скажені пси",
+      "en": "Reservoir Dogs"
     },
-    "year": 1997,
+    "year": 1992,
     "genres": [
       "drama",
-      "romance"
+      "comedy",
+      "action",
+      "thriller",
+      "crime",
+      "adventure",
+      "mystery"
     ],
     "director": {
-      "uk": "Ґас Ван Сент",
-      "en": "Gus Van Sant"
+      "uk": "Квентін Тарантіно",
+      "en": "Quentin Tarantino"
     },
-    "runtime": 126,
+    "runtime": 99,
     "overview": {
-      "uk": "«Розумник Вілл Гантінг» (англ. Good Will Hunting) — американський фільм режисера Гаса Ван Сента, знятий у 1997 році. Фільм присвячений пам'яті Алена Гінсберга та Вільяма Бероуза.",
-      "en": "Good Will Hunting is a 1997 American drama film directed by Gus Van Sant and written by Ben Affleck and Matt Damon. It stars Damon, Affleck, Robin Williams, Stellan Skarsgård, and Minnie Driver, with Casey Affleck and Cole Hauser in supporting roles. Set in Boston, the film follows Will Hunting (Damon), a troubled but self-taught genius working as a janitor at MIT, whose talent is discovered by…"
+      "uk": "«Скажені пси» (англ. Reservoir Dogs) — перший повнометражний фільм режисера Квентіна Тарантіно, психологічна драма з кримінальним сюжетом. Квентін Тарантіно цим фільмом започаткував свій фірмовий стиль: яскраві діалоги, нелінійний розвиток сюжету, спритні стрибки назад і вперед у часі, щоб виявляти нові деталі або грані героїв.",
+      "en": "Reservoir Dogs is a 1992 American heist film written and directed by Quentin Tarantino in his feature-length directorial debut. It stars Harvey Keitel, Tim Roth, Chris Penn, Steve Buscemi, Lawrence Tierney, Michael Madsen, Tarantino, and Edward Bunker as diamond thieves whose heist of a jewelry store goes terribly wrong. Kirk Baltz, Randy Brooks, and Steven Wright also play supporting roles."
     },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/2/21/%D0%A0%D0%BE%D0%B7%D1%83%D0%BC%D0%BD%D0%B8%D0%BA_%D0%92%D1%96%D0%BB%D0%BB_%D0%93%D0%B0%D0%BD%D1%82%D1%96%D0%BD%D2%91.jpg"
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/e/e1/Reservoir_Dogs.jpeg"
   },
   {
     "id": "Q104814",
@@ -2263,28 +2263,6 @@
       "en": "Metropolis is a 1927 German expressionist science-fiction, silent film directed by Fritz Lang and written by Thea von Harbou in collaboration with Lang, based on von Harbou's 1925 novel of the same name (which was written as a treatment). It stars Brigitte Helm, Gustav Fröhlich, Alfred Abel, and Rudolf Klein-Rogge. Erich Pommer produced it in the Babelsberg Studio for Universum Film A.G. (UFA)."
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/0/06/Metropolisposter.jpg"
-  },
-  {
-    "id": "Q29588607",
-    "title": {
-      "uk": "Людина-павук: Навколо всесвіту",
-      "en": "Spider-Man: Into the Spider-Verse"
-    },
-    "year": 2018,
-    "genres": [
-      "drama",
-      "comedy",
-      "action",
-      "sci-fi",
-      "animation",
-      "adventure"
-    ],
-    "runtime": 116,
-    "overview": {
-      "uk": "«Людина-павук: Навколо всесвіту» (англ. Spider-Man: Into the Spider-Verse) — американський супергеройський анімаційний фільм, оснований на коміксах Marvel Comics про Майлза Моралеса. Вийшов на Columbia Pictures і Sony Pictures Animation, дистриб'ютори — Sony Pictures Releasing у США та B&H Film Distribution Company в Україні.",
-      "en": "Spider-Man: Into the Spider-Verse is a 2018 American animated superhero film based on the Marvel Comics character Spider-Man. Directed by Bob Persichetti, Peter Ramsey and Rodney Rothman from a screenplay by Phil Lord and Rothman, it is the first animated film in the Spider-Man franchise. Shameik Moore stars as the voice of  Miles Morales, with Jake Johnson, Hailee Steinfeld, Mahershala Ali, Brian…"
-    },
-    "poster": "https://upload.wikimedia.org/wikipedia/uk/0/0b/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D0%B4%D0%BE_%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%9B%D1%8E%D0%B4%D0%B8%D0%BD%D0%B0-%D0%BF%D0%B0%D0%B2%D1%83%D0%BA-_%D0%9D%D0%B0%D0%B2%D0%BA%D0%BE%D0%BB%D0%BE_%D0%B2%D1%81%D0%B5%D1%81%D0%B2%D1%96%D1%82%D1%83%C2%BB.png"
   },
   {
     "id": "Q183063",
@@ -2376,5 +2354,27 @@
       "en": "City of God (Portuguese: Cidade de Deus) is a 2002 Brazilian epic crime film directed by Fernando Meirelles and co-directed by Kátia Lund. The screenplay, written by Bráulio Mantovani, is adapted from the 1997 novel of the same name by Paulo Lins, though the plot is also loosely based on real events. The film portrays the rise of organized crime in the Cidade de Deus suburb of Rio de Janeiro…"
     },
     "poster": "https://upload.wikimedia.org/wikipedia/uk/2/25/%D0%9C%D1%96%D1%81%D1%82%D0%BE_%D0%B1%D0%BE%D0%B3%D0%B0.jpg"
+  },
+  {
+    "id": "Q29588607",
+    "title": {
+      "uk": "Людина-павук: Навколо всесвіту",
+      "en": "Spider-Man: Into the Spider-Verse"
+    },
+    "year": 2018,
+    "genres": [
+      "drama",
+      "comedy",
+      "action",
+      "sci-fi",
+      "animation",
+      "adventure"
+    ],
+    "runtime": 116,
+    "overview": {
+      "uk": "«Людина-павук: Навколо всесвіту» (англ. Spider-Man: Into the Spider-Verse) — американський супергеройський анімаційний фільм, оснований на коміксах Marvel Comics про Майлза Моралеса. Вийшов на Columbia Pictures і Sony Pictures Animation, дистриб'ютори — Sony Pictures Releasing у США та B&H Film Distribution Company в Україні.",
+      "en": "Spider-Man: Into the Spider-Verse is a 2018 American animated superhero film based on the Marvel Comics character Spider-Man. Directed by Bob Persichetti, Peter Ramsey and Rodney Rothman from a screenplay by Phil Lord and Rothman, it is the first animated film in the Spider-Man franchise. Shameik Moore stars as the voice of  Miles Morales, with Jake Johnson, Hailee Steinfeld, Mahershala Ali, Brian…"
+    },
+    "poster": "https://upload.wikimedia.org/wikipedia/uk/0/0b/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D0%B4%D0%BE_%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%9B%D1%8E%D0%B4%D0%B8%D0%BD%D0%B0-%D0%BF%D0%B0%D0%B2%D1%83%D0%BA-_%D0%9D%D0%B0%D0%B2%D0%BA%D0%BE%D0%BB%D0%BE_%D0%B2%D1%81%D0%B5%D1%81%D0%B2%D1%96%D1%82%D1%83%C2%BB.png"
   }
 ]
