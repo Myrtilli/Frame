@@ -42,7 +42,8 @@ A person who watches films regularly and wants one place to:
 
 - FR-1. The home page shows the most popular films from the built-in catalog
   (see [Film data](#film-data)).
-- FR-2. The search page finds films in the catalog by title, ignoring case.
+- FR-2. The search page finds films in the catalog by their Ukrainian or
+  English title, ignoring case.
 - FR-3. Each film is shown as a card with poster, title and release year.
 - FR-4. Clicking a card opens the film page.
 
@@ -89,7 +90,7 @@ A person who watches films regularly and wants one place to:
   `poster`, `genres`. The profile shows saved films without looking them up
   in the catalog.
 - FR-19. The app shows where the film data comes from: "Film data:
-  Wikidata (CC0). Descriptions: Ukrainian Wikipedia (CC BY-SA 4.0)", with
+  Wikidata (CC0). Descriptions and posters: Wikipedia (CC BY-SA 4.0)", with
   links to both.
 
 ## Acceptance criteria
@@ -123,11 +124,12 @@ A person who watches films regularly and wants one place to:
 
 ## Film data
 
-The app has no film API. The catalog is a fixed list of about 200 well-known
-films in `src/api/movies.json`, built once from
-[Wikidata](https://www.wikidata.org/) and
-[Ukrainian Wikipedia](https://uk.wikipedia.org/). No key, no account and no
-network requests are needed to browse films; only poster images load from
+The app has no film API. The catalog is a fixed list of 100 well-known films
+from the IMDb Top 250 in `src/api/movies.json`, built once from
+[Wikidata](https://www.wikidata.org/) and Wikipedia in
+[Ukrainian](https://uk.wikipedia.org/) and
+[English](https://en.wikipedia.org/). No key, no account and no network
+requests are needed to browse films; only poster images load from
 `upload.wikimedia.org`.
 
 Each film has this shape:
@@ -135,22 +137,26 @@ Each film has this shape:
 ```json
 {
   "id": "Q47703",
-  "title": "Хрещений батько",
+  "title": { "uk": "Хрещений батько", "en": "The Godfather" },
   "year": 1972,
-  "genres": ["драма", "кримінальний фільм"],
-  "director": "Френсіс Форд Коппола",
+  "genres": ["drama", "crime"],
+  "director": { "uk": "Френсіс Форд Коппола", "en": "Francis Ford Coppola" },
   "runtime": 175,
-  "overview": "«Хрещений батько» — гангстерська драма 1972 року…",
+  "overview": { "uk": "«Хрещений батько» — …", "en": "The Godfather is a 1972 …" },
   "poster": "https://upload.wikimedia.org/…"
 }
 ```
 
 - `id` is the film's Wikidata id, used in `/movie/:id`.
+- `title`, `overview` and `director` have a Ukrainian (`uk`) and an English
+  (`en`) version.
+- `director` can be missing.
 - The list is sorted by popularity: the number of Wikipedia language editions
   that have an article about the film. "Popular films" are the first films of
   the list.
-- `genres` use a short fixed list of main genres, so recommendations can
-  match them.
+- `genres` are keys from a short fixed list of main genres, so
+  recommendations can match them. Their names in both languages are in
+  `GENRE_NAMES`, e.g. `GENRE_NAMES.crime.uk` is "кримінал".
 
 `src/api/movies.js` gives the rest of the app these functions, all
 synchronous:
@@ -158,9 +164,9 @@ synchronous:
 | Function                   | Returns                                         |
 | -------------------------- | ----------------------------------------------- |
 | `getPopular(count)`        | the first `count` films of the list             |
-| `searchMovies(query)`      | films whose title contains `query`, ignoring case |
+| `searchMovies(query)`      | films whose Ukrainian or English title contains `query`, ignoring case |
 | `getMovie(id)`             | one film, or `undefined` if there is none       |
-| `getGenres()`              | all genres used in the catalog                  |
+| `getGenres()`              | all genre keys used in the catalog              |
 | `discoverByGenres(genres)` | films that have at least one of `genres`        |
 
 ## Technical constraints
