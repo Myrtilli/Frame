@@ -86,9 +86,8 @@ A person who watches films regularly and wants one place to:
 
 - FR-17. User data (ratings, reviews, watchlist) is stored in `localStorage`
   and survives a page reload.
-- FR-18. For each saved film only the minimum is stored: `id`, `title`,
-  `poster`, `genres`. The profile shows saved films without looking them up
-  in the catalog.
+- FR-18. Only film ids are stored. Pages get the rest of the film data from
+  the catalog with `getMovie(id)`.
 - FR-19. The app shows where the film data comes from: "Film data:
   Wikidata (CC0). Descriptions and posters: Wikipedia (CC BY-SA 4.0)", with
   links to both.
