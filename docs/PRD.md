@@ -40,15 +40,16 @@ A person who watches films regularly and wants one place to:
 
 ### Catalog and search
 
-- FR-1. The home page shows popular films from TMDB.
-- FR-2. The search page finds films by title through TMDB.
+- FR-1. The home page shows the most popular films from the built-in catalog
+  (see [Film data](#film-data)).
+- FR-2. The search page finds films in the catalog by title, ignoring case.
 - FR-3. Each film is shown as a card with poster, title and release year.
 - FR-4. Clicking a card opens the film page.
 
 ### Film page
 
 - FR-5. The film page at `/movie/:id` shows poster, title, year, genres,
-  runtime, overview and TMDB rating.
+  director, runtime and a short description.
 - FR-6. The film page has controls to rate, review and add to the watchlist.
 
 ### Ratings and reviews
@@ -85,20 +86,18 @@ A person who watches films regularly and wants one place to:
 - FR-17. User data (ratings, reviews, watchlist) is stored in `localStorage`
   and survives a page reload.
 - FR-18. For each saved film only the minimum is stored: `id`, `title`,
-  `poster_path`, `genre_ids`. The profile and recommendations work without
-  extra requests for saved films.
-- FR-19. The app has an "About" section with an approved, unmodified TMDB
-  logo, less prominent than the Frame logo, and the notice "This application
-  uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise
-  approved by TMDB", as the
-  [TMDB API terms](https://www.themoviedb.org/api-terms-of-use) require.
+  `poster`, `genres`. The profile shows saved films without looking them up
+  in the catalog.
+- FR-19. The app shows where the film data comes from: "Film data:
+  Wikidata (CC0). Descriptions: Ukrainian Wikipedia (CC BY-SA 4.0)", with
+  links to both.
 
 ## Acceptance criteria
 
 | #     | Criterion                                                                    |
 | ----- | ---------------------------------------------------------------------------- |
-| AC-1  | The home page loads and shows at least one page of popular films.           |
-| AC-2  | Searching for an existing title returns matching films.                     |
+| AC-1  | The home page shows popular films right away, with no loading state.        |
+| AC-2  | Searching for a title from the catalog, in any case, returns that film.     |
 | AC-3  | Searching for a nonsense string shows an "empty results" message.          |
 | AC-4  | Opening `/movie/:id` directly in the browser shows that film.               |
 | AC-5  | A rating and review are still there after a page reload.                    |
@@ -107,7 +106,7 @@ A person who watches films regularly and wants one place to:
 | AC-8  | After rating a film 4 or 5, recommendations include films of its genres.   |
 | AC-9  | Recommendations do not include rated or watchlisted films.                  |
 | AC-10 | Swipe right adds the film to the watchlist; the next card appears.          |
-| AC-11 | If TMDB is unreachable, the page shows an error message instead of breaking. |
+| AC-11 | Opening `/movie/:id` with an id that is not in the catalog shows a "film not found" message. |
 | AC-12 | `npm run lint`, `npm run lint:styles` and `npm run build` pass on `dev`.    |
 
 ## Out of scope for the MVP
@@ -117,20 +116,57 @@ A person who watches films regularly and wants one place to:
 - Lists other than the watchlist.
 - Diary with viewing dates and rewatches.
 - Filters by year, country, director or cast.
+- Films outside the built-in catalog; live data from an online film API.
 - TV series.
 - Import and export of data.
 - Mobile app.
 
+## Film data
+
+The app has no film API. The catalog is a fixed list of about 200 well-known
+films in `src/api/movies.json`, built once from
+[Wikidata](https://www.wikidata.org/) and
+[Ukrainian Wikipedia](https://uk.wikipedia.org/). No key, no account and no
+network requests are needed to browse films; only poster images load from
+`upload.wikimedia.org`.
+
+Each film has this shape:
+
+```json
+{
+  "id": "Q47703",
+  "title": "Хрещений батько",
+  "year": 1972,
+  "genres": ["драма", "кримінальний фільм"],
+  "director": "Френсіс Форд Коппола",
+  "runtime": 175,
+  "overview": "«Хрещений батько» — гангстерська драма 1972 року…",
+  "poster": "https://upload.wikimedia.org/…"
+}
+```
+
+- `id` is the film's Wikidata id, used in `/movie/:id`.
+- The list is sorted by popularity: the number of Wikipedia language editions
+  that have an article about the film. "Popular films" are the first films of
+  the list.
+- `genres` use a short fixed list of main genres, so recommendations can
+  match them.
+
+`src/api/movies.js` gives the rest of the app these functions, all
+synchronous:
+
+| Function                   | Returns                                         |
+| -------------------------- | ----------------------------------------------- |
+| `getPopular(count)`        | the first `count` films of the list             |
+| `searchMovies(query)`      | films whose title contains `query`, ignoring case |
+| `getMovie(id)`             | one film, or `undefined` if there is none       |
+| `getGenres()`              | all genres used in the catalog                  |
+| `discoverByGenres(genres)` | films that have at least one of `genres`        |
+
 ## Technical constraints
 
 - React 19, Vite 8, SCSS Modules, `react-router-dom`.
-- Data source: [TMDB API](https://developer.themoviedb.org/).
-- The app runs locally through `npm run dev`; there is no public deployment.
-- The TMDB token is kept in a local `.env` file as `TMDB_TOKEN`, which is
-  never committed. The Vite dev server proxies `/api/tmdb` to TMDB and adds
-  the token, so it never reaches the browser. Setup:
-  [docs/tmdb-setup.md](tmdb-setup.md).
-- The project is non-commercial: no fees, no ads. TMDB allows this use for
-  free with attribution (FR-19). Data cached in `localStorage` must not be
-  kept longer than 6 months.
-- Text from TMDB is rendered as plain text, never as HTML.
+- The app runs locally through `npm run dev`.
+- Film data is the built-in catalog described in [Film data](#film-data).
+- The project is non-commercial: no fees, no ads.
+- Descriptions are rendered as plain text, never as HTML.
