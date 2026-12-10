@@ -1,0 +1,6 @@
+@use './variables';
+
+@mixin page-shell {
+  min-height: 100vh;
+  padding: variables.$space-page;
+}
