@@ -12,6 +12,8 @@ A Letterboxd-style film diary with recommendations. Team study project.
 
 Task board: [GitHub Projects](<!-- TODO: board link -->)
 
+Product requirements: [docs/PRD.md](docs/PRD.md)
+
 ## Tech stack
 
 - [React](https://react.dev/)
