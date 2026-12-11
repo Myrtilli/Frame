@@ -1,0 +1,82 @@
+@use '../styles/variables' as *;
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  width: 100%;
+  color: $color-text;
+  font-family: $font-base;
+}
+
+.label {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 7.5rem;
+  padding: $space-md;
+  border: 1px solid $color-border;
+  border-radius: 0.5rem;
+  background-color: $color-surface;
+  color: $color-text;
+  font: inherit;
+  resize: vertical;
+
+  &::placeholder {
+    color: $color-text-muted;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: $space-xs;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-md;
+}
+
+.counter {
+  color: $color-text-muted;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+}
+
+.button {
+  padding: $space-md $space-lg;
+  border: 1px solid $color-accent;
+  border-radius: 0.5rem;
+  background-color: $color-surface;
+  color: $color-accent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+
+  &:hover:not(:disabled) {
+    opacity: 0.85;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: $space-xs;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
