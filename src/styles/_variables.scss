@@ -2,3 +2,14 @@ $color-background: #f7f8fa;
 $color-text: #20242c;
 $font-base: system-ui, sans-serif;
 $space-page: 2rem;
+
+$color-card-surface: var(--color-surface, light-dark(#fff, #370100));
+$color-card-poster: var(--color-background, light-dark(#f7f8fa, #200));
+$color-card-text: var(--color-text, light-dark(#20242c, #f5f5f5));
+$color-card-muted: var(--color-text-muted, light-dark(#5f6673, #c4a9a6));
+$color-card-rating: var(--color-rating, light-dark(#985a00, #f2b33d));
+$color-card-border: var(--color-border, light-dark(#dfe2e8, #5a2422));
+$space-card: 0.75rem;
+$space-card-gap: 0.5rem;
+$radius-card: 0.75rem;
+$font-size-card-meta: 0.875rem;
