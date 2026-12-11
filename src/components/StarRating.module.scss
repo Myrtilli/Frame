@@ -1,37 +1,42 @@
+@use '../styles/variables' as *;
+
 .rating {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: $space-sm;
 }
 
 .star {
   padding: 0;
   border: none;
   background: transparent;
-  color: #808080;
-  font-size: 32px;
+  color: $color-text-muted;
+  font-size: 2rem;
   line-height: 1;
   cursor: pointer;
   transition: color 0.2s ease, transform 0.2s ease;
 
   &:hover {
-    color: #ffc107;
+    color: $color-rating;
     transform: scale(1.15);
   }
 
   &:focus-visible {
     outline: 2px solid currentcolor;
-    outline-offset: 4px;
-    border-radius: 4px;
+    outline-offset: $space-xs;
+    border-radius: 0.25rem;
   }
 }
 
 .active {
-  color: #ffc107;
+  color: $color-rating;
 }
 
 .value {
-  margin-left: 8px;
-  font-size: 16px;
+  margin-left: $space-sm;
+  color: $color-text;
+  font-family: $font-base;
+  font-size: 1rem;
   font-weight: 500;
 }

@@ -1,0 +1,8 @@
+@use '../styles/variables' as *;
+
+.feedback {
+  display: flex;
+  flex-direction: column;
+  gap: $space-header;
+  width: 100%;
+}
