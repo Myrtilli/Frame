@@ -12,6 +12,14 @@ export default [
   // Базові правила JavaScript
   js.configs.recommended,
 
+  // Node-скрипти
+  {
+    files: ['scripts/**/*.js'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
+
   // Налаштування React та React Hooks
   {
     files: ['src/**/*.{js,jsx}'],
