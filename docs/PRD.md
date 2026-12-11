@@ -167,6 +167,7 @@ synchronous:
 | `getMovie(id)`             | one film, or `undefined` if there is none       |
 | `getGenres()`              | all genre keys used in the catalog              |
 | `discoverByGenres(genres)` | films that have at least one of `genres`        |
+| `getRecommendations(ratings, watchlist)` | films with genres of films rated 4 or 5, most matching genres first; no rated or watchlisted films; if nothing is rated 4 or 5, all unseen films by popularity |
 
 ## Technical constraints
 
