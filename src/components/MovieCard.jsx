@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import styles from './MovieCard.module.scss';
 
-// eslint-disable-next-line react/prop-types
 export default function MovieCard({ movie: { id, title, year, poster }, rating }) {
   const [failedPoster, setFailedPoster] = useState(null);
   const hasRating = Number.isInteger(rating) && rating >= 1 && rating <= 5;

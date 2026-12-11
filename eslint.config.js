@@ -50,6 +50,9 @@ export default [
       ...react.configs.recommended.rules,
       ...react.configs['jsx-runtime'].rules,
 
+      // React 19 ignores propTypes, so this rule only reports noise.
+      'react/prop-types': 'off',
+
       'react-hooks/rules-of-hooks': 'error',
       'react-hooks/exhaustive-deps': 'warn',
     },
