@@ -1,25 +1,12 @@
-import { useState } from 'react';
+import MoviePoster from '@/components/MoviePoster.jsx';
 import styles from './MovieCard.module.scss';
 
 export default function MovieCard({ movie: { id, title, year, poster }, rating }) {
-  const [failedPoster, setFailedPoster] = useState(null);
   const hasRating = Number.isInteger(rating) && rating >= 1 && rating <= 5;
 
   return (
     <a className={styles.card} href={`/movie/${id}`} lang="uk">
-      <div className={styles.poster} aria-hidden="true">
-        {poster && poster !== failedPoster ? (
-          <img
-            className={styles.image}
-            src={poster}
-            alt=""
-            loading="lazy"
-            onError={() => setFailedPoster(poster)}
-          />
-        ) : (
-          <span>Постер недоступний</span>
-        )}
-      </div>
+      <MoviePoster src={poster} loading="lazy" />
 
       <div className={styles.details}>
         <p className={styles.title} lang={title.uk ? undefined : 'en'}>
