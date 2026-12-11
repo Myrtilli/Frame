@@ -4,7 +4,9 @@
 .app {
   @include mixins.page-shell;
 
-  background-color: variables.$color-background;
+  // Red "spotlight" from the top, like the stage curtain in the presentation.
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, variables.$color-glow, transparent 70%)
+    fixed variables.$color-background;
   color: variables.$color-text;
   font-family: variables.$font-base;
 }

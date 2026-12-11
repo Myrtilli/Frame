@@ -1,0 +1,36 @@
+@use '../styles/variables';
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: variables.$space-page;
+  padding-bottom: variables.$space-header;
+  border-bottom: 1px solid variables.$color-border;
+}
+
+.logo {
+  color: variables.$color-text;
+  font-size: variables.$font-size-logo;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: variables.$space-header;
+}
+
+.link {
+  color: variables.$color-text-muted;
+  text-decoration: none;
+
+  &:hover {
+    color: variables.$color-text;
+  }
+}
+
+.active {
+  color: variables.$color-accent;
+  text-decoration: none;
+}

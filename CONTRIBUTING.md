@@ -49,6 +49,23 @@ fix(api): handle empty search results
 docs: describe npm scripts in README
 ```
 
+## Styles
+
+### Responsive
+
+- Pages work from 360 px to 1440 px wide, with no horizontal scroll.
+- Check at 360, 768 and 1280 px in DevTools.
+- Use flexbox or grid, `rem` and `%`. No fixed widths.
+- Breakpoints come from `src/styles/_variables.scss`.
+
+### One design
+
+- Colors, fonts and spacing come only from `src/styles/_variables.scss`.
+  No hex colors in components.
+- A new value goes into `_variables.scss` first, for both themes.
+- Check every change in the light and the dark theme.
+- Text contrast is at least 4.5:1.
+
 ## Pull requests
 
 1. Pull the latest `dev` and make sure `npm run lint` and `npm run build` pass.
