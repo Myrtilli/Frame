@@ -1,4 +1,5 @@
 import js from '@eslint/js';
+import prettierConfig from 'eslint-config-prettier/flat';
 import globals from 'globals';
 import react from 'eslint-plugin-react';
 import reactHooks from 'eslint-plugin-react-hooks';
@@ -57,4 +58,5 @@ export default [
       'react-hooks/exhaustive-deps': 'warn',
     },
   },
+  prettierConfig,
 ];

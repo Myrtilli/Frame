@@ -15,7 +15,14 @@
   font-size: 2rem;
   line-height: 1;
   cursor: pointer;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+
+  @media (width < $breakpoint-small) {
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+  }
 
   &:hover {
     color: $color-rating;

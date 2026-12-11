@@ -1,7 +1,9 @@
 import { useId, useState } from 'react';
+import useLanguage from '@/i18n/useLanguage.js';
 import styles from './MovieReview.module.scss';
 
 export default function MovieReview({ value = '', onSave }) {
+  const { copy } = useLanguage();
   const [text, setText] = useState(value);
   const reviewId = useId();
 
@@ -18,7 +20,7 @@ export default function MovieReview({ value = '', onSave }) {
   return (
     <form className={styles.review} onSubmit={handleSubmit}>
       <label className={styles.label} htmlFor={reviewId}>
-        Ваша рецензія
+        {copy.review}
       </label>
 
       <textarea
@@ -26,33 +28,23 @@ export default function MovieReview({ value = '', onSave }) {
         className={styles.textarea}
         value={text}
         onChange={(event) => setText(event.target.value)}
-        placeholder="Поділіться своїми враженнями від фільму..."
+        placeholder={copy.reviewHint}
         rows={4}
         maxLength={500}
       />
 
       <div className={styles.footer}>
-        <span className={styles.counter}>
-          {text.length}/500
-        </span>
+        <span className={styles.counter}>{text.length}/500</span>
 
         <div className={styles.actions}>
           {value && (
-            <button
-              className={styles.button}
-              type="button"
-              onClick={handleDelete}
-            >
-              Видалити
+            <button className={styles.button} type="button" onClick={handleDelete}>
+              {copy.deleteReview}
             </button>
           )}
 
-          <button
-            className={styles.button}
-            type="submit"
-            disabled={text.trim() === value}
-          >
-            Зберегти рецензію
+          <button className={styles.button} type="submit" disabled={text.trim() === value}>
+            {copy.saveReview}
           </button>
         </div>
       </div>

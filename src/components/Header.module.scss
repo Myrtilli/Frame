@@ -9,6 +9,11 @@
   margin-bottom: variables.$space-page;
   padding-bottom: variables.$space-header;
   border-bottom: 1px solid variables.$color-border;
+
+  @media (width < variables.$breakpoint-small) {
+    margin-bottom: variables.$space-header;
+    padding-bottom: variables.$space-sm;
+  }
 }
 
 .logo {
@@ -23,23 +28,89 @@
   flex-wrap: wrap;
   align-items: center;
   gap: variables.$space-header;
+  margin-inline-start: auto;
+
+  @media (width < variables.$breakpoint-small) {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: variables.$space-xs;
+  }
+}
+
+.control-track {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  place-items: center;
+  inline-size: calc(5.5rem + 2px);
+  min-block-size: calc(2.75rem + 2px);
+  border: 1px solid variables.$color-border;
+  border-radius: 2rem;
+  background-color: variables.$color-surface;
+  color: variables.$color-text-muted;
+
+  &:hover,
+  &:focus-within {
+    border-color: variables.$color-accent;
+  }
+}
+
+.language-button {
+  display: grid;
+  place-items: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font-size: variables.$font-size-card-meta;
+  font-weight: 700;
+  cursor: pointer;
+
+  > span {
+    display: grid;
+    place-items: center;
+    min-inline-size: 2.125rem;
+    min-block-size: 1.75rem;
+    border-radius: 1rem;
+  }
+
+  &[aria-pressed='true'] > span {
+    background-color: variables.$color-accent;
+    color: variables.$color-surface;
+  }
+
+  &:focus-visible {
+    outline: 2px solid variables.$color-accent;
+    outline-offset: -2px;
+  }
 }
 
 .theme-toggle {
-  padding: variables.$space-xs variables.$space-sm;
-  border: 1px solid variables.$color-border;
-  border-radius: variables.$radius-input;
-  background-color: variables.$color-surface;
-  color: variables.$color-text;
+  padding: 0;
   cursor: pointer;
-
-  &:hover {
-    border-color: variables.$color-accent;
-  }
 
   &:focus-visible {
     outline: 0.125rem solid currentcolor;
     outline-offset: 0.125rem;
+  }
+}
+
+.theme-icon {
+  display: grid;
+  inline-size: 1.75rem;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-family: system-ui, sans-serif;
+  font-size: variables.$font-size-card-meta;
+  line-height: 1;
+
+  &[data-active='true'] {
+    background-color: variables.$color-accent;
+    color: variables.$color-surface;
   }
 }
 
@@ -55,4 +126,33 @@
 .active {
   color: variables.$color-accent;
   text-decoration: none;
+}
+
+@media (width < variables.$breakpoint-small) {
+  .link,
+  .active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+  }
+}
+
+@mixin light-header {
+  border-bottom-color: color-mix(in srgb, variables.$color-accent 35%, variables.$color-border);
+
+  .logo {
+    color: variables.$color-accent;
+  }
+}
+
+:root[data-theme='light'] .header {
+  @include light-header;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .header {
+    @include light-header;
+  }
 }

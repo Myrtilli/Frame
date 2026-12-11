@@ -1,6 +1,9 @@
+import useLanguage from '@/i18n/useLanguage.js';
 import styles from './WatchlistButton.module.scss';
 
 export default function WatchlistButton({ isAdded = false, onToggle }) {
+  const { copy } = useLanguage();
+
   return (
     <button
       type="button"
@@ -12,9 +15,7 @@ export default function WatchlistButton({ isAdded = false, onToggle }) {
         {isAdded ? '✓' : '+'}
       </span>
 
-      <span>
-        {isAdded ? 'У списку перегляду' : 'Хочу подивитись'}
-      </span>
+      <span>{isAdded ? copy.inWatchlist : copy.watchlist}</span>
     </button>
   );
 }

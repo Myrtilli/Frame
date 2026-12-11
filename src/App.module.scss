@@ -9,4 +9,24 @@
     fixed variables.$color-background;
   color: variables.$color-text;
   font-family: variables.$font-base;
+
+  @media (width < variables.$breakpoint-small) {
+    background-attachment: scroll;
+  }
+}
+
+.credits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: variables.$space-xs variables.$space-header;
+  margin-top: variables.$space-page;
+  padding-top: variables.$space-sm;
+  border-top: 1px solid variables.$color-border;
+  color: variables.$color-text-muted;
+  font-size: variables.$font-size-card-meta;
+
+  a {
+    color: inherit;
+    text-underline-offset: variables.$space-xs;
+  }
 }

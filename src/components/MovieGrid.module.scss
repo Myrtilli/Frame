@@ -23,4 +23,6 @@
 
 .item {
   display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
 }

@@ -12,6 +12,12 @@
   @include theme(variables.$theme-dark, dark);
 }
 
+:root[lang='uk'] {
+  --font-base: 'Golos Text', system-ui, sans-serif;
+  --font-display: 'Oswald', 'Golos Text', system-ui, sans-serif;
+  --font-display-weight: 600;
+}
+
 :root[data-theme='light'] {
   @include theme(variables.$theme-light, light);
 }
@@ -49,7 +55,7 @@ video {
 h1,
 h2 {
   font-family: variables.$font-display;
-  font-weight: 400;
+  font-weight: variables.$font-display-weight;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }

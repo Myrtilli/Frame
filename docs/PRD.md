@@ -6,8 +6,8 @@ Frame is a film diary with recommendations. A user finds films, rates and
 reviews the ones they have seen, keeps a list of films to watch, and gets
 suggestions based on what they liked.
 
-The MVP shows that this loop works end to end in the browser: find, rate,
-save, get recommendations.
+The MVP follows a film from search to watchlist and viewing history. Ratings,
+reviews and Swipe interactions help the user discover what to watch next.
 
 ## Target user
 
@@ -42,8 +42,9 @@ A person who watches films regularly and wants one place to:
 
 - FR-1. The home page shows the most popular films from the built-in catalog
   (see [Film data](#film-data)).
-- FR-2. The search page finds films in the catalog by their Ukrainian or
-  English title, ignoring case.
+- FR-2. The search page finds films by Ukrainian or English title, ignoring
+  case. Exact matches rank first. The search query stays in the URL so Back
+  returns to the same results.
 - FR-3. Each film is shown as a card with poster, title and release year.
 - FR-4. Clicking a card opens the film page.
 
@@ -51,7 +52,8 @@ A person who watches films regularly and wants one place to:
 
 - FR-5. The film page at `/movie/:id` shows poster, title, year, genres,
   director, runtime and a short description.
-- FR-6. The film page has controls to rate, review and add to the watchlist.
+- FR-6. The film page has controls to rate, review, add to the watchlist and
+  mark as watched without giving a rating.
 
 ### Ratings and reviews
 
@@ -61,53 +63,62 @@ A person who watches films regularly and wants one place to:
 ### Watchlist
 
 - FR-9. The user can add a film to the watchlist and remove it from the film
-  page and from the profile.
+  page and from the profile. Marking it as watched removes it from the
+  watchlist.
 
 ### Profile
 
-- FR-10. The profile shows rated films, the watchlist and statistics: number
-  of rated films, average rating and most frequent genres.
+- FR-10. The profile shows watched films and the watchlist. The statistics
+  include separate watched and rated counts, the average rating and the
+  most frequent genres among watched films.
 
 ### Recommendations
 
-- FR-11. Recommendations come from the genres of films the user rated 4 or 5.
-- FR-12. Films the user has already rated or added to the watchlist are not
-  recommended.
-- FR-13. If the user has no highly rated films, popular films are shown
-  instead.
+- FR-11. Ratings of 4 and 5 strengthen matching genres, with 5 worth twice
+  as much as 4. Right swipes add a weaker signal, weighted toward less common
+  genres. An explicit rating supersedes any Swipe signal from that film.
+- FR-12. Recommendations exclude watched, rated and watchlisted films, as
+  well as films skipped in the current queue.
+- FR-13. Genre matches come first, with critics’ scores breaking genre ties.
+  Popular films fill the rest of the queue. The card states which genres
+  matched or identifies the film as a popular pick.
 
 ### Swipe mode
 
 - FR-14. The `/swipe` page shows recommended films one card at a time.
-- FR-15. Swipe right adds the film to the watchlist; swipe left skips it.
-- FR-16. Swipe actions also work with buttons, not only gestures.
+- FR-15. Swipe right saves the film to the watchlist and influences what
+  appears next. Swipe left skips it for the current queue. The last action
+  can be undone, and restarting the queue restores skipped candidates.
+- FR-16. Swipe actions work with both gestures and buttons. Dragging shows
+  the action and highlights it once the gesture reaches the swipe threshold.
 
 ### Data and attribution
 
-- FR-17. User data (ratings, reviews, watchlist) is stored in `localStorage`
-  and survives a page reload.
-- FR-18. Only film ids are stored. Pages get the rest of the film data from
+- FR-17. Ratings, reviews, watchlist, watched films, Swipe progress, language
+  and theme are stored in `localStorage` and survive a page reload.
+- FR-18. User data references films by ID. Pages read the film details from
   the catalog with `getMovie(id)`.
-- FR-19. The app shows where the film data comes from: "Film data:
-  Wikidata (CC0). Descriptions and posters: Wikipedia (CC BY-SA 4.0)", with
-  links to both.
+- FR-19. The footer links to Wikidata for film data and Wikipedia for descriptions and posters.
 
 ## Acceptance criteria
 
-| #     | Criterion                                                                    |
-| ----- | ---------------------------------------------------------------------------- |
-| AC-1  | The home page shows popular films right away, with no loading state.        |
-| AC-2  | Searching for a title from the catalog, in any case, returns that film.     |
-| AC-3  | Searching for a nonsense string shows an "empty results" message.          |
-| AC-4  | Opening `/movie/:id` directly in the browser shows that film.               |
-| AC-5  | A rating and review are still there after a page reload.                    |
-| AC-6  | A film added to the watchlist appears in the profile; removing it there works. |
-| AC-7  | Profile statistics change right after a new rating.                         |
-| AC-8  | After rating a film 4 or 5, recommendations include films of its genres.   |
-| AC-9  | Recommendations do not include rated or watchlisted films.                  |
-| AC-10 | Swipe right adds the film to the watchlist; the next card appears.          |
-| AC-11 | Opening `/movie/:id` with an id that is not in the catalog shows a "film not found" message. |
-| AC-12 | `npm run lint`, `npm run lint:styles` and `npm run build` pass on `dev`.    |
+| #     | Criterion                                                                                                |
+| ----- | -------------------------------------------------------------------------------------------------------- |
+| AC-1  | The home page shows popular films right away, with no loading state.                                     |
+| AC-2  | Searching for a title from the catalog, in any case, returns that film.                                  |
+| AC-3  | Searching for a nonsense string shows an "empty results" message.                                        |
+| AC-4  | Opening `/movie/:id` directly in the browser shows that film.                                            |
+| AC-5  | A rating and review are still there after a page reload.                                                 |
+| AC-6  | A film added to the watchlist appears in the profile; removing it there works.                           |
+| AC-7  | Profile statistics change right after a new rating.                                                      |
+| AC-8  | After rating a film 4 or 5, recommendations include films of its genres.                                 |
+| AC-9  | Recommendations exclude watched, rated, watchlisted and currently skipped films.                         |
+| AC-10 | Swipe right adds the film to the watchlist; the next card appears.                                       |
+| AC-11 | Opening `/movie/:id` with an id that is not in the catalog shows a "film not found" message.             |
+| AC-12 | `npm run lint`, `npm run lint:styles` and `npm run build` pass on `dev`.                                 |
+| AC-13 | Marking a watchlisted film as watched moves it to the viewing history without affecting the rated count. |
+| AC-14 | A skipped film stays skipped after reload, and undo restores the previous Swipe action.                  |
+| AC-15 | The header switches the interface language, and the selection survives a reload.                         |
 
 ## Out of scope for the MVP
 
@@ -128,8 +139,8 @@ from the IMDb Top 250 in `src/api/movies.json`, built once from
 [Wikidata](https://www.wikidata.org/) and Wikipedia in
 [Ukrainian](https://uk.wikipedia.org/) and
 [English](https://en.wikipedia.org/). No key, no account and no network
-requests are needed to browse films; only poster images load from
-`upload.wikimedia.org`.
+requests are needed for catalog data. Posters load from `upload.wikimedia.org`,
+and web fonts load from Google Fonts.
 
 Each film has this shape:
 
@@ -141,6 +152,7 @@ Each film has this shape:
   "genres": ["drama", "crime"],
   "director": { "uk": "Френсіс Форд Коппола", "en": "Francis Ford Coppola" },
   "runtime": 175,
+  "criticScore": 97,
   "overview": { "uk": "«Хрещений батько» — …", "en": "The Godfather is a 1972 …" },
   "poster": "https://upload.wikimedia.org/…"
 }
@@ -150,6 +162,7 @@ Each film has this shape:
 - `title`, `overview` and `director` have a Ukrainian (`uk`) and an English
   (`en`) version.
 - `director` can be missing.
+- `criticScore` is the Rotten Tomatoes Tomatometer percentage from Wikidata, when available.
 - The list is sorted by popularity: the number of Wikipedia language editions
   that have an article about the film. "Popular films" are the first films of
   the list.
@@ -160,14 +173,14 @@ Each film has this shape:
 `src/api/movies.js` gives the rest of the app these functions, all
 synchronous:
 
-| Function                   | Returns                                         |
-| -------------------------- | ----------------------------------------------- |
-| `getPopular(count)`        | the first `count` films of the list             |
-| `searchMovies(query)`      | films whose Ukrainian or English title contains `query`, ignoring case |
-| `getMovie(id)`             | one film, or `undefined` if there is none       |
-| `getGenres()`              | all genre keys used in the catalog              |
-| `discoverByGenres(genres)` | films that have at least one of `genres`        |
-| `getRecommendations(ratings, watchlist)` | films with genres of films rated 4 or 5, most matching genres first; no rated or watchlisted films; if nothing is rated 4 or 5, all unseen films by popularity |
+| Function                                                              | Returns                                                                                                        |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `getPopular(count)`                                                   | the first `count` films of the list                                                                            |
+| `searchMovies(query)`                                                 | films whose Ukrainian or English title contains `query`, ignoring case                                         |
+| `getMovie(id)`                                                        | one film, or `undefined` if there is none                                                                      |
+| `getGenres()`                                                         | all genre keys used in the catalog                                                                             |
+| `discoverByGenres(genres)`                                            | films that have at least one of `genres`                                                                       |
+| `getRecommendations(ratings, watchlist, { watched, skipped, liked })` | eligible films ranked by genre match, followed by popular films. Each result includes its matching genre keys. |
 
 ## Technical constraints
 

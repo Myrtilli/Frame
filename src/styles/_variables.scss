@@ -11,15 +11,15 @@ $theme-dark: (
   glow: rgb(165 28 28 / 45%),
 );
 $theme-light: (
-  background: #faf6f5,
-  surface: #fff,
-  border: #e6d3d1,
-  text: #200,
-  text-muted: #6e4f4c,
-  accent: #a51c1c,
-  brand: #a51c1c,
-  rating: #985a00,
-  glow: rgb(165 28 28 / 10%),
+  background: #f6f1e8,
+  surface: #fffaf2,
+  border: #dfcbb9,
+  text: #2c1b17,
+  text-muted: #68524a,
+  accent: #a12118,
+  brand: #ae281d,
+  rating: #854914,
+  glow: rgb(177 104 42 / 13%),
 );
 
 // Components use these; the values switch with the theme in global.scss.
@@ -32,8 +32,9 @@ $color-accent: var(--color-accent);
 $color-brand: var(--color-brand);
 $color-rating: var(--color-rating);
 $color-glow: var(--color-glow);
-$font-base: montserrat, system-ui, sans-serif;
-$font-display: 'Bebas Neue', impact, sans-serif;
+$font-base: var(--font-base, montserrat, system-ui, sans-serif);
+$font-display: var(--font-display, 'Bebas Neue', impact, sans-serif);
+$font-display-weight: var(--font-display-weight, 400);
 $font-size-logo: 1.5rem;
 $font-size-card-meta: 0.875rem;
 $space-page: 2rem;
