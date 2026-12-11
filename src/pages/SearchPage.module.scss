@@ -1,0 +1,26 @@
+@use '../styles/variables';
+
+.field {
+  display: grid;
+  gap: variables.$space-field;
+  max-width: 32rem;
+  margin-block: variables.$space-grid;
+}
+
+.input {
+  min-width: 0;
+  padding: variables.$space-field variables.$space-grid;
+  border: 1px solid variables.$color-text-muted;
+  border-radius: variables.$radius-input;
+  background-color: variables.$color-surface;
+  color: variables.$color-text;
+
+  &:focus-visible {
+    outline: 0.125rem solid variables.$color-accent;
+    outline-offset: 0.125rem;
+  }
+}
+
+.status {
+  color: variables.$color-text-muted;
+}
