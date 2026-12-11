@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { GENRE_NAMES, getRecommendations } from '@/api/movies.js';
 import MovieCard from '@/components/MovieCard.jsx';
 import useLanguage from '@/i18n/useLanguage.js';
@@ -30,6 +31,9 @@ export default function SwipePage() {
   const matchingGenres = movie?.recommendationGenres
     .slice(0, 2)
     .map((genre) => GENRE_NAMES[genre]?.[language] ?? genre);
+  const dragDistance = Math.abs(dragOffset);
+  const previewAction = dragOffset > 0 ? 'save' : 'skip';
+  const showPreview = !isReturning && dragDistance >= 14;
 
   useEffect(
     () => () => {
@@ -166,15 +170,27 @@ export default function SwipePage() {
           onDragStart={(event) => event.preventDefault()}
         >
           <MovieCard movie={movie} />
+          {showPreview && (
+            <span
+              className={`${styles.preview} ${styles[`${previewAction}-preview`]}`}
+              data-ready={dragDistance >= SWIPE_THRESHOLD}
+              aria-hidden="true"
+            >
+              {previewAction === 'save' ? copy.swipeSave : copy.swipeSkip}
+            </span>
+          )}
         </div>
       ) : (
         <div className={styles.empty}>
           <p>{copy.queueEmpty}</p>
           {swipe.skipped.length > 0 && (
-            <button type="button" className={styles.restart} onClick={restartSwipe}>
+            <button type="button" className={styles['queue-action']} onClick={restartSwipe}>
               {copy.restartQueue}
             </button>
           )}
+          <Link to="/" className={styles['queue-action']}>
+            {copy.browseCatalog}
+          </Link>
         </div>
       )}
 

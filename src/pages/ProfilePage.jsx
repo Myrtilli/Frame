@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { GENRE_NAMES, getMovie } from '@/api/movies.js';
 import MovieGrid from '@/components/MovieGrid.jsx';
 import useUserData from '@/hooks/useUserData.js';
@@ -64,7 +65,12 @@ export default function ProfilePage() {
         {watchedMovies.length ? (
           <MovieGrid movies={watchedMovies} />
         ) : (
-          <p className={styles.empty}>{copy.watchedEmpty}</p>
+          <div className={styles.empty}>
+            <p>{copy.watchedEmpty}</p>
+            <Link to="/search" className={styles.action}>
+              {copy.findFilm}
+            </Link>
+          </div>
         )}
       </section>
 
@@ -95,7 +101,12 @@ export default function ProfilePage() {
             )}
           />
         ) : (
-          <p className={styles.empty}>{copy.watchlistEmpty}</p>
+          <div className={styles.empty}>
+            <p>{copy.watchlistEmpty}</p>
+            <Link to="/swipe" className={styles.action}>
+              {copy.browseSwipe}
+            </Link>
+          </div>
         )}
       </section>
     </div>

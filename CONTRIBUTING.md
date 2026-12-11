@@ -29,17 +29,17 @@ Commit messages follow [Conventional Commits](https://www.conventionalcommits.or
 
 The scope is optional. Main types:
 
-| Type       | When to use                                     |
-| ---------- | ----------------------------------------------- |
-| `feat`     | new functionality                               |
-| `fix`      | bug fix                                         |
-| `docs`     | documentation only                              |
-| `style`    | formatting, no logic changes                    |
-| `refactor` | restructuring code without changing behavior   |
-| `test`     | tests                                           |
-| `build`    | build setup, dependencies                       |
-| `ci`       | GitHub Actions                                  |
-| `chore`    | other repository maintenance                    |
+| Type       | When to use                                  |
+| ---------- | -------------------------------------------- |
+| `feat`     | new functionality                            |
+| `fix`      | bug fix                                      |
+| `docs`     | documentation only                           |
+| `style`    | formatting, no logic changes                 |
+| `refactor` | restructuring code without changing behavior |
+| `test`     | tests                                        |
+| `build`    | build setup, dependencies                    |
+| `ci`       | GitHub Actions                               |
+| `chore`    | other repository maintenance                 |
 
 Examples:
 
@@ -66,9 +66,13 @@ docs: describe npm scripts in README
 - Check every change in the light and the dark theme.
 - Text contrast is at least 4.5:1.
 
+## Local checks
+
+Install dependencies with `npm ci` to set up Husky. Before committing, lint-staged applies Prettier and runs ESLint or Stylelint on the relevant staged files. Run `npm run format` if you need to format the project outside a commit.
+
 ## Pull requests
 
-1. Pull the latest `dev` and make sure `npm run lint` and `npm run build` pass.
+1. Pull the latest `dev` and make sure `npm run lint`, `npm run lint:styles` and `npm run build` pass.
 2. Open a PR into `dev` and fill in the template.
 3. Put `Closes #<issue-number>` in the PR description to link the issue. GitHub closes issues automatically only on merges into `main`, so close the issue by hand after the PR is merged into `dev`.
 4. Another team member reviews and merges the PR.

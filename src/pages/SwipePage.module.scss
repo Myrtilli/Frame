@@ -23,6 +23,7 @@
 }
 
 .card {
+  position: relative;
   width: 100%;
   max-width: 20rem;
   min-width: 0;
@@ -38,6 +39,35 @@
   &:active {
     cursor: grabbing;
   }
+}
+
+.preview {
+  position: absolute;
+  inset-block-start: $space-md;
+  padding: $space-xs $space-sm;
+  border: 2px solid var(--swipe-preview-color);
+  border-radius: $radius-input;
+  background-color: $color-surface;
+  color: var(--swipe-preview-color);
+  font-weight: 700;
+  pointer-events: none;
+
+  &[data-ready='true'] {
+    background-color: var(--swipe-preview-color);
+    color: $color-surface;
+  }
+}
+
+.save-preview {
+  --swipe-preview-color: #{$color-rating};
+
+  inset-inline-start: $space-md;
+}
+
+.skip-preview {
+  --swipe-preview-color: #{$color-accent};
+
+  inset-inline-end: $space-md;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -97,7 +127,9 @@
   text-align: center;
 }
 
-.restart {
+.queue-action {
+  display: inline-grid;
+  place-items: center;
   min-block-size: 2.75rem;
   padding: $space-sm $space-header;
   border: 1px solid $color-accent;
@@ -105,6 +137,7 @@
   background: $color-surface;
   color: $color-accent;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
 
   &:focus-visible {
