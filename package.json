@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "lint:styles": "stylelint \"src/**/*.{css,scss}\""
+    "lint:styles": "stylelint \"src/**/*.{css,scss}\"",
+    "build:movies": "node scripts/build-movies.js"
   },
   "dependencies": {
     "react": "^19.3.1",
