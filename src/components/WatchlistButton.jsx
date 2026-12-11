@@ -1,6 +1,5 @@
 import styles from './WatchlistButton.module.scss';
 
-// eslint-disable-next-line react/prop-types
 export default function WatchlistButton({ isAdded = false, onToggle }) {
   return (
     <button
