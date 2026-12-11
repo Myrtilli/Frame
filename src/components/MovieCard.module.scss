@@ -43,6 +43,12 @@
   font-size: variables.$font-size-card-meta;
 }
 
+.film-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: variables.$space-card-gap;
+}
+
 .rating {
   color: variables.$color-rating;
 }

@@ -236,6 +236,32 @@ GROUP BY ?film ?imdb ?article ?links`;
   return data.results.bindings;
 }
 
+// Rotten Tomatoes "Tomatometer score" (review score P444, method P459), newest value per film.
+const TOMATOMETER = 'Q108403393';
+
+async function fetchCriticScores(filmIds) {
+  const values = filmIds.map((id) => `wd:${id}`).join(' ');
+  const query = `
+SELECT ?film ?score ?date WHERE {
+  VALUES ?film { ${values} }
+  ?film p:P444 ?statement.
+  ?statement ps:P444 ?score; pq:P459 wd:${TOMATOMETER}.
+  OPTIONAL { ?statement pq:P585 ?date }
+}`;
+  const data = await getJson(
+    `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`,
+  );
+  const newest = new Map();
+  for (const row of data.results.bindings) {
+    const id = row.film.value.split('/').pop();
+    const date = row.date?.value ?? '';
+    const percent = Number.parseInt(row.score.value, 10);
+    if (Number.isNaN(percent) || (newest.has(id) && newest.get(id).date >= date)) continue;
+    newest.set(id, { percent, date });
+  }
+  return new Map([...newest].map(([id, { percent }]) => [id, percent]));
+}
+
 async function fetchWikipedia(lang, titles) {
   const pages = new Map();
   for (let i = 0; i < titles.length; i += WIKI_BATCH) {
@@ -296,6 +322,7 @@ const toOverview = (page) => (page?.extract ? shorten(page.extract.replace(STRES
 
 const ukTitles = rows.map((row) => articleTitle(row.article.value));
 const enTitles = rows.filter((row) => row.enArticle).map((row) => articleTitle(row.enArticle.value));
+const criticScores = await fetchCriticScores(rows.map((row) => row.film.value.split('/').pop()));
 const ukPages = await fetchWikipedia('uk', ukTitles);
 const enPages = await fetchWikipedia('en', enTitles);
 
@@ -303,8 +330,9 @@ const movies = rows
   .map((row, index) => {
     const ukPage = ukPages.get(ukTitles[index]);
     const enPage = row.enArticle ? enPages.get(articleTitle(row.enArticle.value)) : undefined;
+    const id = row.film.value.split('/').pop();
     const movie = {
-      id: row.film.value.split('/').pop(),
+      id,
       title: {
         uk: ukPage && stripQualifier(ukPage.title),
         en: enPage ? stripQualifier(enPage.title) : row.enLabel?.value,
@@ -313,6 +341,7 @@ const movies = rows
       genres: toGenres(row.genres?.value ?? ''),
       director: row.director && { uk: row.director.value, en: row.directorEn?.value ?? row.director.value },
       runtime: row.runtime ? Math.round(Number(row.runtime.value)) : undefined,
+      criticScore: criticScores.get(id),
       overview: { uk: toOverview(ukPage), en: toOverview(enPage) },
       poster: ukPage?.thumbnail?.source.split('?')[0],
     };

@@ -1,8 +1,9 @@
 import MoviePoster from '@/components/MoviePoster.jsx';
 import styles from './MovieCard.module.scss';
 
-export default function MovieCard({ movie: { id, title, year, poster }, rating }) {
+export default function MovieCard({ movie: { id, title, year, poster, criticScore }, rating }) {
   const hasRating = Number.isInteger(rating) && rating >= 1 && rating <= 5;
+  const hasCriticScore = Number.isInteger(criticScore) && criticScore >= 0 && criticScore <= 100;
 
   return (
     <a className={styles.card} href={`/movie/${id}`} lang="uk">
@@ -14,7 +15,14 @@ export default function MovieCard({ movie: { id, title, year, poster }, rating }
         </p>
 
         <div className={styles.metadata}>
-          <span>{year}</span>
+          <div className={styles['film-metadata']}>
+            <span>{year}</span>
+            {hasCriticScore && (
+              <span>
+                <span role="img" aria-label="Оцінка критиків Rotten Tomatoes">🍅</span> {criticScore}%
+              </span>
+            )}
+          </div>
           {hasRating ? (
             <span className={styles.rating}>
               <span role="img" aria-label="Оцінка">★</span> {rating}/5
