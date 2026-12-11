@@ -35,9 +35,21 @@ $color-glow: var(--color-glow);
 $font-base: montserrat, system-ui, sans-serif;
 $font-display: 'Bebas Neue', impact, sans-serif;
 $font-size-logo: 1.5rem;
+$font-size-card-meta: 0.875rem;
 $space-page: 2rem;
 $space-header: 1rem;
 $space-xs: 0.25rem;
 $space-sm: 0.5rem;
 $space-md: 0.75rem;
 $space-lg: 1.25rem;
+$space-grid: 1rem;
+$space-field: 0.5rem;
+$space-card: 0.75rem;
+$space-card-gap: 0.5rem;
+$radius-card: 0.75rem;
+$radius-input: 0.5rem;
+
+// Breakpoints
+$breakpoint-small: 36rem;
+$breakpoint-medium: 48rem;
+$breakpoint-large: 72rem;

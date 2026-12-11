@@ -46,3 +46,22 @@ export function getGenres() {
 export function discoverByGenres(selectedGenres) {
   return movies.filter((movie) => movie.genres.some((genre) => selectedGenres.includes(genre)));
 }
+
+const HIGH_RATING = 4;
+
+export function getRecommendations(ratings, watchlist) {
+  const excludedIds = new Set([...Object.keys(ratings), ...watchlist]);
+  const likedGenres = new Set(
+    Object.entries(ratings)
+      .filter(([, rating]) => rating >= HIGH_RATING)
+      .flatMap(([id]) => getMovie(id)?.genres ?? []),
+  );
+  const candidates = movies.filter((movie) => !excludedIds.has(movie.id));
+  if (!likedGenres.size) return candidates;
+
+  const countLikedGenres = (movie) => movie.genres.filter((genre) => likedGenres.has(genre)).length;
+
+  return candidates
+    .filter((movie) => countLikedGenres(movie) > 0)
+    .sort((a, b) => countLikedGenres(b) - countLikedGenres(a));
+}
