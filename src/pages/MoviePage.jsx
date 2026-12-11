@@ -2,9 +2,12 @@ import { useParams } from 'react-router-dom';
 import { GENRE_NAMES, getMovie } from '@/api/movies.js';
 import MoviePoster from '@/components/MoviePoster.jsx';
 import styles from './MoviePage.module.scss';
+import WatchlistButton from '@/components/WatchlistButton.jsx';
+import useUserData from '@/hooks/useUserData.js';
 
 export default function MoviePage() {
   const { id } = useParams();
+  const { watchlist, toggleWatchlist } = useUserData();
   const movie = getMovie(id);
 
   if (!movie) return <h1>Film not found</h1>;
@@ -47,6 +50,10 @@ export default function MoviePage() {
           <h2>Опис</h2>
           <p lang={overview.uk ? undefined : 'en'}>{overview.uk || overview.en}</p>
         </div>
+        <WatchlistButton
+          isAdded={watchlist.includes(id)}
+          onToggle={() => toggleWatchlist(id)}
+        />
       </div>
     </article>
   );

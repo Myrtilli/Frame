@@ -11,11 +11,9 @@
   margin-inline: auto;
 
   @media (width >= variables.$breakpoint-small) {
-    grid-template-areas:
-      'poster title'
-      'poster details';
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    grid-template-rows: auto 1fr;
+    grid-template:
+      'poster title' auto
+      'poster details' 1fr / minmax(0, 1fr) minmax(0, 2fr);
     column-gap: variables.$space-page;
   }
 }

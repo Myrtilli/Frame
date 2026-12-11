@@ -1,0 +1,42 @@
+@use '../styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-field;
+  max-width: 100%;
+  padding: $space-card $space-header;
+  border: 1px solid $color-accent;
+  border-radius: $radius-input;
+  background-color: transparent;
+  color: $color-accent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background-color: $color-surface;
+    color: $color-text;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: $space-field;
+  }
+}
+
+.active {
+  background-color: $color-surface;
+  color: $color-text;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
