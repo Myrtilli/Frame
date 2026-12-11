@@ -1,4 +1,5 @@
 import { Link, NavLink } from 'react-router-dom';
+import ThemeToggle from './ThemeToggle.jsx';
 import styles from './Header.module.scss';
 
 const NAV_LINKS = [
@@ -23,6 +24,7 @@ export default function Header() {
             {label}
           </NavLink>
         ))}
+        <ThemeToggle />
       </nav>
     </header>
   );
