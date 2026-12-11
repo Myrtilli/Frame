@@ -2,8 +2,10 @@
 
 .header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: variables.$space-sm;
   margin-bottom: variables.$space-page;
   padding-bottom: variables.$space-header;
   border-bottom: 1px solid variables.$color-border;
@@ -18,7 +20,27 @@
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: variables.$space-header;
+}
+
+.theme-toggle {
+  padding: variables.$space-xs variables.$space-sm;
+  border: 1px solid variables.$color-border;
+  border-radius: variables.$radius-input;
+  background-color: variables.$color-surface;
+  color: variables.$color-text;
+  cursor: pointer;
+
+  &:hover {
+    border-color: variables.$color-accent;
+  }
+
+  &:focus-visible {
+    outline: 0.125rem solid currentcolor;
+    outline-offset: 0.125rem;
+  }
 }
 
 .link {

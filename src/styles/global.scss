@@ -1,22 +1,24 @@
 @use './variables';
 
-@mixin theme($colors) {
+@mixin theme($colors, $scheme) {
   @each $name, $value in $colors {
     --color-#{$name}: #{$value};
   }
+
+  color-scheme: $scheme;
 }
 
 :root {
-  @include theme(variables.$theme-dark);
+  @include theme(variables.$theme-dark, dark);
+}
 
-  color-scheme: dark;
+:root[data-theme='light'] {
+  @include theme(variables.$theme-light, light);
 }
 
 @media (prefers-color-scheme: light) {
-  :root {
-    @include theme(variables.$theme-light);
-
-    color-scheme: light;
+  :root:not([data-theme]) {
+    @include theme(variables.$theme-light, light);
   }
 }
 
