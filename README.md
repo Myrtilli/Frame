@@ -4,13 +4,15 @@ A Letterboxd-style film diary with recommendations. Team study project.
 
 ## Team
 
-| Role      | Name        | GitHub     |
-| --------- | ----------- | ---------- |
-| Team Lead | [Full name] | [@handle]  |
-| Developer | [Full name] | [@handle]  |
-| Developer | [Full name] | [@handle]  |
+| Role      | Name     | GitHub                                   |
+| --------- | -------- | ---------------------------------------- |
+| Team Lead | Kateryna | [@Myrtilli](https://github.com/Myrtilli) |
+| Developer | Dmytro   | [@distraw](https://github.com/distraw)   |
+| Developer | Mariia   | [@Fukuro0](https://github.com/Fukuro0)   |
 
 Task board: [GitHub Projects](<!-- TODO: board link -->)
+
+Product requirements: [docs/PRD.md](docs/PRD.md)
 
 ## Tech stack
 
