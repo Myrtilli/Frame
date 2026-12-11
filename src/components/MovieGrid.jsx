@@ -2,7 +2,6 @@ import MovieCard from '@/components/MovieCard.jsx';
 import useUserData from '@/hooks/useUserData.js';
 import styles from './MovieGrid.module.scss';
 
-// eslint-disable-next-line react/prop-types
 export default function MovieGrid({ movies }) {
   const { ratings } = useUserData();
 
