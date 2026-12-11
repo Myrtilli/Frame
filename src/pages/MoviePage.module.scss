@@ -1,0 +1,94 @@
+@use '../styles/variables';
+
+.movie {
+  display: grid;
+  grid-template-areas:
+    'title'
+    'poster'
+    'details';
+  gap: variables.$space-grid;
+  max-width: 70rem;
+  margin-inline: auto;
+
+  @media (width >= variables.$breakpoint-small) {
+    grid-template:
+      'poster title' auto
+      'poster details' 1fr / minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: variables.$space-page;
+  }
+}
+
+.title {
+  grid-area: title;
+  overflow-wrap: anywhere;
+}
+
+.poster {
+  grid-area: poster;
+  align-self: start;
+  max-width: 24rem;
+  overflow: hidden;
+  border: 1px solid variables.$color-border;
+  border-radius: variables.$radius-card;
+}
+
+.poster img {
+  object-fit: contain;
+}
+
+.details {
+  display: grid;
+  grid-area: details;
+  align-content: start;
+  gap: variables.$space-page;
+}
+
+.metadata {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: variables.$space-grid;
+  margin: 0;
+}
+
+.metadata dt {
+  color: variables.$color-text-muted;
+}
+
+.metadata dd {
+  margin: variables.$space-card-gap 0 0;
+  overflow-wrap: anywhere;
+}
+
+.description p {
+  max-width: 40rem;
+  margin-top: variables.$space-card-gap;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: variables.$space-sm;
+}
+
+.watched-button {
+  min-block-size: 2.75rem;
+  padding: variables.$space-card variables.$space-header;
+  border: 1px solid variables.$color-accent;
+  border-radius: variables.$radius-input;
+  background: variables.$color-surface;
+  color: variables.$color-accent;
+  font-weight: 600;
+  cursor: pointer;
+
+  &[aria-pressed='true'] {
+    background: variables.$color-accent;
+    color: variables.$color-surface;
+  }
+
+  &:focus-visible {
+    outline: 2px solid variables.$color-accent;
+    outline-offset: 2px;
+  }
+}

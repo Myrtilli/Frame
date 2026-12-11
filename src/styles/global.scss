@@ -1,3 +1,33 @@
+@use './variables';
+
+@mixin theme($colors, $scheme) {
+  @each $name, $value in $colors {
+    --color-#{$name}: #{$value};
+  }
+
+  color-scheme: $scheme;
+}
+
+:root {
+  @include theme(variables.$theme-dark, dark);
+}
+
+:root[lang='uk'] {
+  --font-base: 'Golos Text', system-ui, sans-serif;
+  --font-display: 'Oswald', 'Golos Text', system-ui, sans-serif;
+  --font-display-weight: 600;
+}
+
+:root[data-theme='light'] {
+  @include theme(variables.$theme-light, light);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    @include theme(variables.$theme-light, light);
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -20,6 +50,14 @@ picture,
 video {
   display: block;
   max-width: 100%;
+}
+
+h1,
+h2 {
+  font-family: variables.$font-display;
+  font-weight: variables.$font-display-weight;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 button,

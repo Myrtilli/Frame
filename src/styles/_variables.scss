@@ -1,4 +1,56 @@
-$color-background: #f7f8fa;
-$color-text: #20242c;
-$font-base: system-ui, sans-serif;
+// Colors from the Frame presentation. Text contrast is at least WCAG AA (4.5:1).
+$theme-dark: (
+  background: #200,
+  surface: #370100,
+  border: #5a2422,
+  text: #f5f5f5,
+  text-muted: #c4a9a6,
+  accent: #f0524f,
+  brand: #a51c1c,
+  rating: #f2b33d,
+  glow: rgb(165 28 28 / 45%),
+);
+$theme-light: (
+  background: #f6f1e8,
+  surface: #fffaf2,
+  border: #dfcbb9,
+  text: #2c1b17,
+  text-muted: #68524a,
+  accent: #a12118,
+  brand: #ae281d,
+  rating: #854914,
+  glow: rgb(177 104 42 / 13%),
+);
+
+// Components use these; the values switch with the theme in global.scss.
+$color-background: var(--color-background);
+$color-surface: var(--color-surface);
+$color-border: var(--color-border);
+$color-text: var(--color-text);
+$color-text-muted: var(--color-text-muted);
+$color-accent: var(--color-accent);
+$color-brand: var(--color-brand);
+$color-rating: var(--color-rating);
+$color-glow: var(--color-glow);
+$font-base: var(--font-base, montserrat, system-ui, sans-serif);
+$font-display: var(--font-display, 'Bebas Neue', impact, sans-serif);
+$font-display-weight: var(--font-display-weight, 400);
+$font-size-logo: 1.5rem;
+$font-size-card-meta: 0.875rem;
 $space-page: 2rem;
+$space-header: 1rem;
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 0.75rem;
+$space-lg: 1.25rem;
+$space-grid: 1rem;
+$space-field: 0.5rem;
+$space-card: 0.75rem;
+$space-card-gap: 0.5rem;
+$radius-card: 0.75rem;
+$radius-input: 0.5rem;
+
+// Breakpoints
+$breakpoint-small: 36rem;
+$breakpoint-medium: 48rem;
+$breakpoint-large: 72rem;

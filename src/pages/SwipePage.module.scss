@@ -1,0 +1,147 @@
+@use '../styles/variables' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-page;
+  width: 100%;
+  overflow-x: clip;
+
+  @media (width < $breakpoint-small) {
+    gap: $space-md;
+  }
+}
+
+.intro {
+  text-align: center;
+}
+
+.reason {
+  color: $color-text-muted;
+  font-size: $font-size-card-meta;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 20rem;
+  min-width: 0;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+
+  @media (width < $breakpoint-small) {
+    --movie-poster-max-height: clamp(10rem, 34svh, 20rem);
+    --movie-poster-fit: contain;
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.preview {
+  position: absolute;
+  inset-block-start: $space-md;
+  padding: $space-xs $space-sm;
+  border: 2px solid var(--swipe-preview-color);
+  border-radius: $radius-input;
+  background-color: $color-surface;
+  color: var(--swipe-preview-color);
+  font-weight: 700;
+  pointer-events: none;
+
+  &[data-ready='true'] {
+    background-color: var(--swipe-preview-color);
+    color: $color-surface;
+  }
+}
+
+.save-preview {
+  --swipe-preview-color: #{$color-rating};
+
+  inset-inline-start: $space-md;
+}
+
+.skip-preview {
+  --swipe-preview-color: #{$color-accent};
+
+  inset-inline-end: $space-md;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .returning {
+    transition: transform 180ms ease-out;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: $space-grid;
+}
+
+.button {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border: 1px solid $color-border;
+  border-radius: 50%;
+  background: $color-surface;
+  color: $color-text;
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 150ms ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 2px;
+  }
+}
+
+.skip {
+  color: $color-accent;
+}
+
+.like {
+  color: $color-rating;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: $space-sm;
+  color: $color-text-muted;
+  text-align: center;
+}
+
+.queue-action {
+  display: inline-grid;
+  place-items: center;
+  min-block-size: 2.75rem;
+  padding: $space-sm $space-header;
+  border: 1px solid $color-accent;
+  border-radius: $radius-input;
+  background: $color-surface;
+  color: $color-accent;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 2px;
+  }
+}

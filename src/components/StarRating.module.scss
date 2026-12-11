@@ -1,0 +1,49 @@
+@use '../styles/variables' as *;
+
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-sm;
+}
+
+.star {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: $color-text-muted;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+
+  @media (width < $breakpoint-small) {
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+  }
+
+  &:hover {
+    color: $color-rating;
+    transform: scale(1.15);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentcolor;
+    outline-offset: $space-xs;
+    border-radius: 0.25rem;
+  }
+}
+
+.active {
+  color: $color-rating;
+}
+
+.value {
+  margin-left: $space-sm;
+  color: $color-text;
+  font-family: $font-base;
+  font-size: 1rem;
+  font-weight: 500;
+}

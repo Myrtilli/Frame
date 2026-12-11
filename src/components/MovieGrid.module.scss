@@ -1,0 +1,28 @@
+@use '../styles/variables';
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: variables.$space-grid;
+  margin: variables.$space-grid 0 0;
+  padding: 0;
+  list-style: none;
+
+  @media (width >= variables.$breakpoint-small) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @media (width >= variables.$breakpoint-medium) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  @media (width >= variables.$breakpoint-large) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.item {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+}

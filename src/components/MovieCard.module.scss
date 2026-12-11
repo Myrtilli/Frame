@@ -1,0 +1,54 @@
+@use '../styles/variables';
+
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid variables.$color-border;
+  border-radius: variables.$radius-card;
+  background-color: variables.$color-surface;
+  color: variables.$color-text;
+  font-family: variables.$font-base;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 0.125rem solid currentcolor;
+    outline-offset: 0.125rem;
+  }
+}
+
+.details {
+  display: grid;
+  align-content: space-between;
+  gap: variables.$space-card-gap;
+  padding: variables.$space-card;
+}
+
+.title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.card:hover .title {
+  text-decoration: underline;
+}
+
+.metadata {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: variables.$space-card-gap;
+  color: variables.$color-text-muted;
+  font-size: variables.$font-size-card-meta;
+}
+
+.film-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: variables.$space-card-gap;
+}
+
+.rating {
+  color: variables.$color-rating;
+}
