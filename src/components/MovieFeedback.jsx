@@ -3,7 +3,6 @@ import StarRating from './StarRating.jsx';
 import MovieReview from './MovieReview.jsx';
 import styles from './MovieFeedback.module.scss';
 
-// eslint-disable-next-line react/prop-types
 export default function MovieFeedback({ movieId }) {
   const { ratings, reviews, rate, setReview } = useUserData();
 

@@ -1,7 +1,6 @@
 import { useId, useState } from 'react';
 import styles from './MovieReview.module.scss';
 
-// eslint-disable-next-line react/prop-types
 export default function MovieReview({ value = '', onSave }) {
   const [text, setText] = useState(value);
   const reviewId = useId();

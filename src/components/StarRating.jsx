@@ -2,7 +2,6 @@ import styles from './StarRating.module.scss';
 
 const RATINGS = [1, 2, 3, 4, 5];
 
-// eslint-disable-next-line react/prop-types
 export default function StarRating({ value = 0, onChange }) {
   return (
     <div className={styles.rating} role="group" aria-label="Оцінка фільму">
