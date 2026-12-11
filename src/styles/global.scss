@@ -1,3 +1,25 @@
+@use './variables';
+
+@mixin theme($colors) {
+  @each $name, $value in $colors {
+    --color-#{$name}: #{$value};
+  }
+}
+
+:root {
+  @include theme(variables.$theme-dark);
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    @include theme(variables.$theme-light);
+
+    color-scheme: light;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -20,6 +42,14 @@ picture,
 video {
   display: block;
   max-width: 100%;
+}
+
+h1,
+h2 {
+  font-family: variables.$font-display;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 button,
