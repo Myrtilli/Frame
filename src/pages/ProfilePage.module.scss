@@ -1,0 +1,68 @@
+@use '../styles/variables' as *;
+
+.profile {
+  display: grid;
+  gap: $space-page;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: $space-grid;
+  margin: 0;
+
+  > div {
+    display: grid;
+    align-content: start;
+    gap: $space-sm;
+    padding: $space-lg;
+    border: 1px solid $color-border;
+    border-radius: $radius-card;
+    background-color: $color-surface;
+  }
+
+  dt {
+    color: $color-text-muted;
+    font-size: $font-size-card-meta;
+  }
+
+  dd {
+    margin: 0;
+    color: $color-accent;
+    font-size: $font-size-logo;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+}
+
+.empty {
+  margin-top: $space-sm;
+  color: $color-text-muted;
+}
+
+.actions {
+  display: grid;
+  gap: $space-xs;
+  margin-top: $space-sm;
+}
+
+.action {
+  min-block-size: 2.75rem;
+  padding: $space-sm;
+  border: 1px solid $color-border;
+  border-radius: $radius-input;
+  background-color: $color-surface;
+  color: $color-accent;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-accent;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentcolor;
+    outline-offset: 2px;
+  }
+}

@@ -1,7 +1,9 @@
 import { useState } from 'react';
+import useLanguage from '@/i18n/useLanguage.js';
 import styles from './MoviePoster.module.scss';
 
 export default function MoviePoster({ src, alt = '', loading }) {
+  const { copy } = useLanguage();
   const [failedPoster, setFailedPoster] = useState(null);
 
   return (
@@ -15,7 +17,7 @@ export default function MoviePoster({ src, alt = '', loading }) {
           onError={() => setFailedPoster(src)}
         />
       ) : (
-        <span>Постер недоступний</span>
+        <span>{copy.posterUnavailable}</span>
       )}
     </div>
   );

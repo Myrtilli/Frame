@@ -9,4 +9,8 @@
     fixed variables.$color-background;
   color: variables.$color-text;
   font-family: variables.$font-base;
+
+  @media (width < variables.$breakpoint-small) {
+    background-attachment: scroll;
+  }
 }

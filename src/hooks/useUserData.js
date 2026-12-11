@@ -1,8 +1,27 @@
 import { useSyncExternalStore } from 'react';
-import { getAll, rate, setReview, subscribe, toggleWatchlist } from '@/storage/userData.js';
+import {
+  getAll,
+  rate,
+  recordSwipe,
+  restartSwipe,
+  setReview,
+  subscribe,
+  toggleWatched,
+  toggleWatchlist,
+  undoSwipe,
+} from '@/storage/userData.js';
 
 export default function useUserData() {
   const data = useSyncExternalStore(subscribe, getAll);
 
-  return { ...data, rate, setReview, toggleWatchlist };
+  return {
+    ...data,
+    rate,
+    recordSwipe,
+    restartSwipe,
+    setReview,
+    toggleWatched,
+    toggleWatchlist,
+    undoSwipe,
+  };
 }

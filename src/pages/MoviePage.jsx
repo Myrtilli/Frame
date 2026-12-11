@@ -1,59 +1,80 @@
 import { useParams } from 'react-router-dom';
 import { GENRE_NAMES, getMovie } from '@/api/movies.js';
+import MovieFeedback from '@/components/MovieFeedback.jsx';
 import MoviePoster from '@/components/MoviePoster.jsx';
+import { localize } from '@/i18n/messages.js';
+import useLanguage from '@/i18n/useLanguage.js';
 import styles from './MoviePage.module.scss';
 import WatchlistButton from '@/components/WatchlistButton.jsx';
 import useUserData from '@/hooks/useUserData.js';
 
 export default function MoviePage() {
+  const { language, copy } = useLanguage();
   const { id } = useParams();
-  const { watchlist, toggleWatchlist } = useUserData();
+  const { watched, watchlist, toggleWatched, toggleWatchlist } = useUserData();
   const movie = getMovie(id);
 
-  if (!movie) return <h1>Film not found</h1>;
+  if (!movie) return <h1>{copy.filmNotFound}</h1>;
 
   const { title, poster, year, runtime, director, genres, overview } = movie;
-  const filmTitle = title.uk || title.en;
-  const genreNames = genres.map((genre) => GENRE_NAMES[genre].uk).join(', ');
+  const filmTitle = localize(title, language);
+  const filmDirector = localize(director, language);
+  const filmOverview = localize(overview, language);
+  const genreNames = genres.map((genre) => GENRE_NAMES[genre]?.[language] ?? genre).join(', ');
+  const isWatched = watched.includes(id);
 
   return (
-    <article className={styles.movie} lang="uk">
-      <h1 className={styles.title} lang={title.uk ? undefined : 'en'}>{filmTitle}</h1>
+    <article className={styles.movie}>
+      <h1 className={styles.title} lang={filmTitle.lang}>
+        {filmTitle.text}
+      </h1>
 
       <div className={styles.poster}>
-        <MoviePoster key={id} src={poster} alt={`Постер фільму «${filmTitle}»`} />
+        <MoviePoster key={id} src={poster} alt={copy.posterFor(filmTitle.text)} />
       </div>
 
       <div className={styles.details}>
         <dl className={styles.metadata}>
           <div>
-            <dt>Рік виходу</dt>
+            <dt>{copy.releaseYear}</dt>
             <dd>{year}</dd>
           </div>
           <div>
-            <dt>Тривалість</dt>
-            <dd>{runtime ? `${runtime} хв` : 'Невідома'}</dd>
+            <dt>{copy.runtime}</dt>
+            <dd>{runtime ? copy.minutes(runtime) : copy.unknownRuntime}</dd>
           </div>
           <div>
-            <dt>Режисер</dt>
-            <dd lang={!director?.uk && director?.en ? 'en' : undefined}>
-              {director?.uk || director?.en || 'Невідомий'}
-            </dd>
+            <dt>{copy.director}</dt>
+            <dd lang={filmDirector.lang}>{filmDirector.text ?? copy.unknownDirector}</dd>
           </div>
           <div>
-            <dt>Жанри</dt>
+            <dt>{copy.genres}</dt>
             <dd>{genreNames}</dd>
           </div>
         </dl>
 
         <div className={styles.description}>
-          <h2>Опис</h2>
-          <p lang={overview.uk ? undefined : 'en'}>{overview.uk || overview.en}</p>
+          <h2>{copy.overview}</h2>
+          <p lang={filmOverview.lang}>{filmOverview.text}</p>
         </div>
-        <WatchlistButton
-          isAdded={watchlist.includes(id)}
-          onToggle={() => toggleWatchlist(id)}
-        />
+        <div className={styles.actions}>
+          {!isWatched && (
+            <WatchlistButton
+              isAdded={watchlist.includes(id)}
+              onToggle={() => toggleWatchlist(id)}
+            />
+          )}
+          <button
+            type="button"
+            className={styles['watched-button']}
+            aria-label={copy.watched}
+            aria-pressed={isWatched}
+            onClick={() => toggleWatched(id)}
+          >
+            {isWatched ? `✓ ${copy.watched}` : copy.markWatched}
+          </button>
+        </div>
+        <MovieFeedback movieId={id} />
       </div>
     </article>
   );

@@ -1,4 +1,5 @@
 import { useLayoutEffect, useState, useSyncExternalStore } from 'react';
+import useLanguage from '@/i18n/useLanguage.js';
 import styles from './Header.module.scss';
 
 const STORAGE_KEY = 'frame:theme';
@@ -24,9 +25,11 @@ function getSystemTheme() {
 }
 
 export default function ThemeToggle() {
+  const { copy } = useLanguage();
   const [savedTheme, setSavedTheme] = useState(readSavedTheme);
   const systemTheme = useSyncExternalStore(subscribeToSystemTheme, getSystemTheme, () => 'dark');
-  const nextTheme = (savedTheme ?? systemTheme) === 'light' ? 'dark' : 'light';
+  const currentTheme = savedTheme ?? systemTheme;
+  const nextTheme = currentTheme === 'light' ? 'dark' : 'light';
 
   useLayoutEffect(() => {
     if (savedTheme) document.documentElement.dataset.theme = savedTheme;
@@ -44,11 +47,24 @@ export default function ThemeToggle() {
   return (
     <button
       type="button"
-      className={styles['theme-toggle']}
-      aria-label={`Switch to ${nextTheme} theme`}
+      className={`${styles['control-track']} ${styles['theme-toggle']}`}
+      aria-label={nextTheme === 'light' ? copy.lightTheme : copy.darkTheme}
       onClick={toggleTheme}
     >
-      <span aria-hidden="true">{nextTheme === 'light' ? '☀️' : '🌙'}</span>
+      <span
+        className={styles['theme-icon']}
+        aria-hidden="true"
+        data-active={currentTheme === 'light'}
+      >
+        ☀︎
+      </span>
+      <span
+        className={styles['theme-icon']}
+        aria-hidden="true"
+        data-active={currentTheme === 'dark'}
+      >
+        ☾
+      </span>
     </button>
   );
 }

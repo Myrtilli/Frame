@@ -2,5 +2,10 @@
 
 @mixin page-shell {
   min-height: 100vh;
+  min-height: 100dvh;
   padding: variables.$space-page;
+
+  @media (width < variables.$breakpoint-small) {
+    padding: variables.$space-header;
+  }
 }

@@ -20,19 +20,42 @@ export const GENRE_NAMES = {
   history: { uk: 'історичний', en: 'history' },
 };
 
-const genres = [...new Set(movies.flatMap((movie) => movie.genres))];
+const genreCounts = new Map();
+for (const { genres } of movies) {
+  for (const genre of genres) {
+    genreCounts.set(genre, (genreCounts.get(genre) ?? 0) + 1);
+  }
+}
+const genres = [...genreCounts.keys()];
 
 export function getPopular(count) {
   return movies.slice(0, count);
 }
 
+function normalizeTitle(title) {
+  return title.normalize('NFC').trim().toLowerCase().replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ');
+}
+
 export function searchMovies(query) {
-  const normalizedQuery = query.trim().toLowerCase();
+  const normalizedQuery = normalizeTitle(query);
   if (!normalizedQuery) return [];
 
-  return movies.filter((movie) =>
-    Object.values(movie.title).some((title) => title.toLowerCase().includes(normalizedQuery)),
-  );
+  const exact = [];
+  const prefix = [];
+  const partial = [];
+
+  for (const movie of movies) {
+    const titles = Object.values(movie.title).map(normalizeTitle);
+    if (titles.includes(normalizedQuery)) {
+      exact.push(movie);
+    } else if (titles.some((title) => title.startsWith(normalizedQuery))) {
+      prefix.push(movie);
+    } else if (titles.some((title) => title.includes(normalizedQuery))) {
+      partial.push(movie);
+    }
+  }
+
+  return [...exact, ...prefix, ...partial];
 }
 
 export function getMovie(id) {
@@ -48,20 +71,51 @@ export function discoverByGenres(selectedGenres) {
 }
 
 const HIGH_RATING = 4;
+const SWIPE_GENRE_WEIGHT = 0.25;
 
-export function getRecommendations(ratings, watchlist) {
-  const excludedIds = new Set([...Object.keys(ratings), ...watchlist]);
-  const likedGenres = new Set(
-    Object.entries(ratings)
-      .filter(([, rating]) => rating >= HIGH_RATING)
-      .flatMap(([id]) => getMovie(id)?.genres ?? []),
-  );
-  const candidates = movies.filter((movie) => !excludedIds.has(movie.id));
-  if (!likedGenres.size) return candidates;
+export function getRecommendations(
+  ratings,
+  watchlist,
+  { watched = [], skipped = [], liked = [] } = {},
+) {
+  const excludedIds = new Set([...Object.keys(ratings), ...watchlist, ...watched, ...skipped]);
+  const genreWeights = new Map();
 
-  const countLikedGenres = (movie) => movie.genres.filter((genre) => likedGenres.has(genre)).length;
+  function addGenreWeight(genre, weight) {
+    genreWeights.set(genre, (genreWeights.get(genre) ?? 0) + weight);
+  }
 
-  return candidates
-    .filter((movie) => countLikedGenres(movie) > 0)
-    .sort((a, b) => countLikedGenres(b) - countLikedGenres(a));
+  for (const [id, rating] of Object.entries(ratings)) {
+    if (rating < HIGH_RATING) continue;
+    for (const genre of getMovie(id)?.genres ?? []) {
+      addGenreWeight(genre, rating - HIGH_RATING + 1);
+    }
+  }
+
+  for (const id of new Set(liked)) {
+    if (Object.hasOwn(ratings, id)) continue;
+    for (const genre of getMovie(id)?.genres ?? []) {
+      const specificity = 1 - genreCounts.get(genre) / movies.length;
+      addGenreWeight(genre, SWIPE_GENRE_WEIGHT * specificity);
+    }
+  }
+
+  return movies
+    .filter(({ id }) => !excludedIds.has(id))
+    .map((movie) => {
+      const matches = movie.genres
+        .filter((genre) => genreWeights.get(genre) > 0)
+        .sort((a, b) => genreWeights.get(b) - genreWeights.get(a));
+      const score = matches.reduce((total, genre) => total + genreWeights.get(genre), 0);
+      return { movie, score, matches };
+    })
+    .sort((a, b) => {
+      const difference = b.score - a.score;
+      if (difference || a.score === 0) return difference;
+      return (b.movie.criticScore ?? -1) - (a.movie.criticScore ?? -1);
+    })
+    .map(({ movie, matches }) => ({
+      ...movie,
+      recommendationGenres: matches,
+    }));
 }
